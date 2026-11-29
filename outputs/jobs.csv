@@ -1,4 +1,30 @@
 source,role,vibe,title,company,salary_min_usd,salary_max_usd,location,url
+remoteok,Unknown,0,Appointment Setter,Convertros,0,0,Remote,https://remoteOK.com/remote-jobs/remote-appointment-setter-convertros-1138257
+remoteok,Sales / SDR,0,Senior Account Manager â Environmental Analytical Services,SGS,85000,110000,US Only,https://remoteOK.com/remote-jobs/remote-senior-account-manager-environmental-analytical-services-sgs-1138256
+remoteok,Unknown,0,"Clinical Account Executive, Oncology - Charlotte, NC",AbbVie,132000,238000,US Only,https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-charlotte-nc-abbvie-1138255
+remoteok,Unknown,0,"Specialty Representative - Virology HCV - (Greater Seattle, Tacoma, WA, Alaska)",AbbVie,96000,174000,US Only,https://remoteOK.com/remote-jobs/remote-specialty-representative-virology-hcv-greater-seattle-tacoma-wa-alaska-abbvie-1138254
+remoteok,Sales / SDR,0,Account Manager,Veremark,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-account-manager-veremark-1138253
+remoteok,Sales / SDR,0,Clinical Sales Representative,Intuitive,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-clinical-sales-representative-intuitive-1138252
+remoteok,Sales / SDR,0,Endoluminal Sales Representative,Intuitive,0,0,US Only,https://remoteOK.com/remote-jobs/remote-endoluminal-sales-representative-intuitive-1138251
+remoteok,Unknown,0,"Clinical Account Executive, Oncology - New Jersey",AbbVie,132000,238000,US Only,https://remoteOK.com/remote-jobs/remote-clinical-account-executive-oncology-new-jersey-abbvie-1138250
+remoteok,Unknown,0,Principal AI translation architect 200 languages Rust,Travoom,0,0,US Only,https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249
+remoteok,Sales / SDR,0,Virtual Sales Representative - Dermatology - Remote,EVERSANA,65000,85000,US Only,https://remoteOK.com/remote-jobs/remote-virtual-sales-representative-dermatology-remote-eversana-1138248
+remoteok,Unknown,0,Pricing & Monetization Strategist / Manager,The Nielsen Company,105600,196240,US Only,https://remoteOK.com/remote-jobs/remote-pricing-monetization-strategist-manager-the-nielsen-company-1138247
+remoteok,Sales / SDR,0,Commercial Business Development Manager - Syringes,Gerresheimer,0,0,US Only,https://remoteOK.com/remote-jobs/remote-commercial-business-development-manager-syringes-gerresheimer-1138246
+remoteok,Support,0,"Senior Research Director, Customer Success",NielsenIQ,0,0,US Only,https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245
+remoteok,Engineering,0,Senior Solution Engineer,Snowflake,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244
+remoteok,Unknown,0,Commercial Counsel - Germany,ElevenLabs,0,0,Europe,https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243
+remoteok,HR,0,Talent Operations Specialist,TRM Labs,0,0,US Only,https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242
+remoteok,Product / PM,0,"Senior Product Manager, Custody",Paxos,216000,247650,US Only,https://remoteOK.com/remote-jobs/remote-senior-product-manager-custody-paxos-1138241
+remoteok,Unknown,0,Logistics Analyst,Vultr,0,0,US Only,https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240
+remoteok,Engineering,0,"Senior Software Engineer, Cloud Networking",Vultr,0,0,US Only,https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239
+remoteok,Engineering,0,Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote,Truelogic Software,0,0,Latin America,https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238
+remoteok,Data,0,Senior Data Engineer - Real Estate,Truelogic Software,0,0,Latin America,https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237
+remoteok,Data,0,Senior Data Engineer - Real Estate - Brazil,Truelogic Software,0,0,Latin America,https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236
+remoteok,Product / PM,0,"Lead Product Manager, Financial Institutions",TRM Labs,0,0,US Only,https://remoteOK.com/remote-jobs/remote-lead-product-manager-financial-institutions-trm-labs-1138235
+remoteok,Product / PM,0,"Senior Product Manager, Offers & Loyalty Partnerships",Hopper,299000,380000,Canada Only,https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234
+remoteok,Unknown,0,"Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",TRM Labs,85770,168333,US Only,https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233
+remoteok,Data,0,"Data Scientist, Enterprise Analytics",GitLab,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232
 remoteok,Data,0,Senior Data Engineer,Lemon.io,50000,140000,Remote,https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229
 remoteok,Unknown,0,Demo Specialist I,HighLevel,0,0,US Only,https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228
 remoteok,Sales / SDR,0,Account Manager II,HighLevel,0,0,US Only,https://remoteOK.com/remote-jobs/remote-account-manager-ii-highlevel-1138227
@@ -73,32 +99,6 @@ remoteok,Marketing,0,Product Marketing Manager - Ostro,Veeva Systems,0,0,US Only
 remoteok,Unknown,0,Commercial Manager - Europe,Lyra Health,51000,70000,UK Only,https://remoteOK.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149
 remoteok,Marketing,0,SEO - Manager,Bounteous,0,0,US Only,https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148
 remoteok,Unknown,0,"Manager, Account Managment",agiloft,0,0,US Only,https://remoteOK.com/remote-jobs/remote-manager-account-managment-agiloft-1138147
-remoteok,Unknown,0,Creative Director,Luxury Presence,185000,215000,US Only,https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146
-remoteok,Unknown,0,Account Executive,IDMWORKS,0,0,US Only,https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145
-remoteok,Marketing,0,Lifecycle Marketing Manager,Lifeforce,85000,135000,US Only,https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144
-remoteok,Sales / SDR,0,"Director of Sales, North America",Insider One,0,0,US Only,https://remoteOK.com/remote-jobs/remote-director-of-sales-north-america-insider-one-1138143
-remoteok,Sales / SDR,0,Regional Sales Manager (Automotive Software Sales),Keyloop,0,0,Canada Only,https://remoteOK.com/remote-jobs/remote-regional-sales-manager-automotive-software-sales-keyloop-1138142
-remoteok,Sales / SDR,0,Enterprise Sales Executive,Loadsmart,127000,150000,US Only,https://remoteOK.com/remote-jobs/remote-enterprise-sales-executive-loadsmart-1138141
-remoteok,Design (UI/UX),0,"English to Belarusian Review Lead for UI, Marketing & Product Content",Welo Data,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-english-to-belarusian-review-lead-for-ui-marketing-product-content-welo-data-1138140
-remoteok,Unknown,0,Enterprise Account Executive - Southeast,agiloft,0,0,US Only,https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-southeast-agiloft-1138139
-remoteok,Unknown,0,"Sr. Manager, Revenue Enablement",Secure Code Warrior,0,0,US Only,https://remoteOK.com/remote-jobs/remote-sr-manager-revenue-enablement-secure-code-warrior-1138138
-remoteok,Unknown,0,"Channel Manager, North America Midwest (with LATAM Partner Coverage)",Secure Code Warrior,0,0,US Only,https://remoteOK.com/remote-jobs/remote-channel-manager-north-america-midwest-with-latam-partner-coverage-secure-code-warrior-1138137
-remoteok,Cybersecurity,0,Regional Account Manager - Canada (Technical/Cybersecurity),zimperium,0,0,Canada Only,https://remoteOK.com/remote-jobs/remote-regional-account-manager-canada-technical-cybersecurity-zimperium-1138136
-remoteok,Sales / SDR,0,Account Manager,Everbridge,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-account-manager-everbridge-1138135
-remoteok,Unknown,0,Federal Account Executive,Metabase,0,0,US Only,https://remoteOK.com/remote-jobs/remote-federal-account-executive-metabase-1138134
-remoteok,Sales / SDR,0,B2B Sales Representative (Legal Industry) Part-time | 21428,Wing,8400,9000,US Only,https://remoteOK.com/remote-jobs/remote-b2b-sales-representative-legal-industry-part-time-21428-wing-1138133
-remoteok,Unknown,0,Account Executive I - 1096 (Remote),Lightcast,0,0,US Only,https://remoteOK.com/remote-jobs/remote-account-executive-i-1096-remote-lightcast-1138132
-remoteok,Unknown,0,"Enterprise  Account Executive - (Illinois, Wisconsin, Indiana and Michigan)",Sonatype,0,0,US Only,https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-illinois-wisconsin-indiana-and-michigan-sonatype-1138131
-remoteok,Marketing,0,SEO Manager (Remote),Silverback Strategies,75000,90000,US Only,https://remoteOK.com/remote-jobs/remote-seo-manager-remote-silverback-strategies-1138130
-remoteok,Marketing,0,Senior SEO Manager (Remote),Silverback Strategies,90000,110000,US Only,https://remoteOK.com/remote-jobs/remote-senior-seo-manager-remote-silverback-strategies-1138129
-remoteok,Unknown,0,Senior Paid Media Manager (Remote),Silverback Strategies,90000,115000,US Only,https://remoteOK.com/remote-jobs/remote-senior-paid-media-manager-remote-silverback-strategies-1138128
-remoteok,Unknown,0,Commercial Account Executive,Apryse,120000,180000,Canada Only,https://remoteOK.com/remote-jobs/remote-commercial-account-executive-apryse-1138127
-remoteok,Unknown,0,Paid Media Specialist,Kinsta,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-paid-media-specialist-kinsta-1138126
-remoteok,Sales / SDR,0,"Regional Vice President, Field Sales",Saviynt,220000,250000,US Only,https://remoteOK.com/remote-jobs/remote-regional-vice-president-field-sales-saviynt-1138125
-remoteok,Unknown,0,North America Alliance and Partnerships Director (Remote),Vendavo,0,0,US Only,https://remoteOK.com/remote-jobs/remote-north-america-alliance-and-partnerships-director-remote-vendavo-1138124
-remoteok,Unknown,0,"Alliance Manager III, Public Sector (R-20221)",Dun & Bradstreet,161600,271500,US Only,https://remoteOK.com/remote-jobs/remote-alliance-manager-iii-public-sector-r-20221-dun-bradstreet-1138123
-remoteok,Design (UI/UX),0,"Client Acquisitions Specialist, Inside Sales",Koala Health,37440,41600,US Only,https://remoteOK.com/remote-jobs/remote-client-acquisitions-specialist-inside-sales-koala-health-1138122
-remoteok,QA / Testing,0,Associate Director of Field Marketing - Quality Cloud - Europe,Veeva Systems,0,0,UK Only,https://remoteOK.com/remote-jobs/remote-associate-director-of-field-marketing-quality-cloud-europe-veeva-systems-1138121
 remotive,Unknown,0,Produktspezialist:in (German-speaking),Creative Force ,,,"Europe, EMEA, Germany, European timezones",https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212
 remotive,Engineering,0,WordPress Theme & Plugin Developer,Steward Web Development,,,"Americas, LATAM, Canada, USA timezones",https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179
 remotive,Marketing,0,Content Reviewer - United States,TELUS Digital,,,USA,https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177
@@ -115,106 +115,106 @@ remotive,Unknown,0,Freelance Writer,IAPWE,,,Worldwide,https://remotive.com/remot
 remotive,Marketing,0,Content Reviewer - United States,TELUS Digital,,,USA,https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166
 remotive,Unknown,0,Freelance Copywriter,Coalition Technologies ,,,Worldwide,https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306
 remotive,Engineering,0,Full-Stack Developer,"Fluence International, Inc.",,,Worldwide,https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165
-jobicy,Product / PM,0,Staff Product Manager | Referral Program and Client Management,Wellhub,,,Brazil,https://jobicy.com/jobs/164624-staff-product-manager-referral-program-and-client-management
-jobicy,Unknown,0,"Compliance Lead, Japan",Binance,,,Japan,https://jobicy.com/jobs/164620-compliance-lead-japan
-jobicy,Engineering,0,Staff Platform Engineer | Observability,Wellhub,,,Brazil,https://jobicy.com/jobs/164619-staff-platform-engineer-observability
-jobicy,Engineering,0,Staff Platform Engineer,Wellhub,,,Brazil,https://jobicy.com/jobs/164617-staff-platform-engineer-5
-jobicy,Engineering,0,Staff Corporate Network Engineer | CorpIT,Wellhub,,,Brazil,https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit
-jobicy,Marketing,0,"Senior Director of Growth, Web Strategy & Operations",Wellhub,,,Brazil,https://jobicy.com/jobs/164613-senior-director-of-growth-web-strategy-operations
-jobicy,Marketing,0,Binance Accelerator Program - User Communications Specialist (Chinese Content),Binance,,,"Hong Kong,  Malaysia,  Singapore",https://jobicy.com/jobs/164612-binance-accelerator-program-user-communications-specialist-chinese-content
-jobicy,Marketing,0,"Head of Growth, Web Strategy & Digital Experience",Wellhub,,,Brazil,https://jobicy.com/jobs/164611-head-of-growth-web-strategy-digital-experience
-jobicy,Unknown,0,Director of Brand Strategy,Who Gives A Crap,,,Australia,https://jobicy.com/jobs/164609-director-of-brand-strategy
-jobicy,Unknown,0,"Enterprise Account Executive, CEE",Horizon3.ai,,,Poland,https://jobicy.com/jobs/164608-enterprise-account-executive-cee
-jobicy,Support,0,Sr. Customer Success Manager,Firework,,,"Bulgaria,  Romania",https://jobicy.com/jobs/164607-sr-customer-success-manager-11
-jobicy,Unknown,0,Strategic Account Executive 3 (Central EMEA),Twilio,,,UK,https://jobicy.com/jobs/164606-strategic-account-executive-3-central-emea
-jobicy,Unknown,0,"Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",TRM Labs,115000,168333,"EMEA,  USA",https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations
-jobicy,Data,0,Staff Data Engineer,Twilio,,,Ireland,https://jobicy.com/jobs/164604-staff-data-engineer-6
-jobicy,Cybersecurity,0,Staff Security Engineer,Paddle,,,"Ireland,  Portugal,  UK",https://jobicy.com/jobs/164603-staff-security-engineer-3
-jobicy,Sales / SDR,0,"Manager, Business Development, APJ",Temporal Technologies,162400,213150,Singapore,https://jobicy.com/jobs/164602-manager-business-development-apj
-jobicy,Support,0,"Customer Success Manager, Israel",TRM Labs,,,Israel,https://jobicy.com/jobs/164601-customer-success-manager-israel
-jobicy,Sales / SDR,0,Presales Engineer,Twilio,,,"Ireland,  Spain,  UK",https://jobicy.com/jobs/164600-presales-engineer-2
-jobicy,Sales / SDR,0,Business Development Representative,Paddle,,,UK,https://jobicy.com/jobs/164599-business-development-representative-27
-jobicy,Support,0,WordPress Advanced Support Guide,GoDaddy,,,Serbia,https://jobicy.com/jobs/164598-wordpress-advanced-support-guide
-jobicy,Unknown,0,Strategic Project Lead - Speech & Audio AI (London),Appen,,,UK,https://jobicy.com/jobs/157678-strategic-project-lead-speech-audio-ai-london
-jobicy,Unknown,0,Strategic Project Lead - Multimodal AI (London),Appen,,,UK,https://jobicy.com/jobs/157673-strategic-project-lead-multimodal-ai-london
-jobicy,Unknown,0,Strategic Project Lead - AI Post-Training (London),Appen,,,UK,https://jobicy.com/jobs/157662-strategic-project-lead-ai-post-training-london
-jobicy,Marketing,0,Senior Product Marketing Manager | Sweden | Remote,Grafana Labs,775444,930533,Europe,https://jobicy.com/jobs/157688-senior-product-marketing-manager-sweden-remote
-jobicy,Marketing,0,Senior Product Marketing Manager | Spain | Remote,Grafana Labs,82988,99586,Spain,https://jobicy.com/jobs/157687-senior-product-marketing-manager-spain-remote
-jobicy,Marketing,0,Senior Product Marketing Manager | Ireland | Remote,Grafana Labs,104000,124800,Ireland,https://jobicy.com/jobs/157686-senior-product-marketing-manager-ireland-remote
-jobicy,Marketing,0,Senior Product Marketing Manager | Germany | Remote,Grafana Labs,97034,116441,Germany,https://jobicy.com/jobs/157685-senior-product-marketing-manager-germany-remote
-jobicy,Engineering,0,"Senior Engineering Manager, Grafana Frontend | United Kingdom | Remote",Grafana Labs,117949,141539,UK,https://jobicy.com/jobs/157684-senior-engineering-manager-grafana-frontend-united-kingdom-remote
-jobicy,Engineering,0,"Senior Engineering Manager, Grafana Frontend | Sweden | Remote",Grafana Labs,996819,1196182,Sweden,https://jobicy.com/jobs/157681-senior-engineering-manager-grafana-frontend-sweden-remote
-jobicy,Engineering,0,Principal Software Architect,Testlio,,,"EMEA,  USA",https://jobicy.com/jobs/157679-principal-software-architect-2
-jobicy,Engineering,0,"Senior Engineering Manager, Grafana Frontend | Spain | Remote",Grafana Labs,106680,128016,Spain,https://jobicy.com/jobs/157676-senior-engineering-manager-grafana-frontend-spain-remote
-jobicy,Cybersecurity,0,Senior Clinical Research Associate,Precision Medicine Group,,,Germany,https://jobicy.com/jobs/157672-senior-clinical-research-associate
-jobicy,Engineering,0,"Senior Engineering Manager, Grafana Frontend | Ireland | Remote",Grafana Labs,133600,160320,Europe,https://jobicy.com/jobs/157670-senior-engineering-manager-grafana-frontend-ireland-remote
-jobicy,Sysadmin / DevOps,0,Senior Software Engineer - Search Infrastructure,Algolia,67500,94000,France,https://jobicy.com/jobs/157669-senior-software-engineer-search-infrastructure
-jobicy,Engineering,0,"Senior Software Engineer, Containers",Chainguard,157000,184000,"Canada,  Germany,  UK,  USA",https://jobicy.com/jobs/157668-senior-software-engineer-containers
-jobicy,Sales / SDR,0,"Account Manager, Western Canada",StackAdapt,88000,121000,Canada,https://jobicy.com/jobs/157655-account-manager-western-canada
-jobicy,Unknown,0,"Federal Health (VA, DHA, HHS) Account Executive (Remote: DC/MD/VA)",Veeam Software,262000,535260,USA,https://jobicy.com/jobs/157652-federal-health-va-dha-hhs-account-executive-remote-dc-md-va
-jobicy,Unknown,0,Digital Web Research Analyst,Veeam Software,112056,257520,USA,https://jobicy.com/jobs/157638-digital-web-research-analyst
-jobicy,Unknown,0,Art Director,StackAdapt,129882,178588,"Canada,  USA",https://jobicy.com/jobs/157658-art-director-2
-jobicy,Cybersecurity,0,"Account Manager, SoCal",StackAdapt,88000,121000,USA,https://jobicy.com/jobs/157647-account-manager-socal
-jobicy,Unknown,0,Threat Investigator Team Lead,Discord,132000,148500,USA,https://jobicy.com/jobs/157646-threat-investigator-team-lead
-jobicy,Sales / SDR,0,"Account Manager, Enterprise",StackAdapt,88000,121000,USA,https://jobicy.com/jobs/157637-account-manager-enterprise
-jobicy,Support,0,"Director, Customer Support",Wheel,126000,179300,USA,https://jobicy.com/jobs/157632-director-customer-support
-jobicy,Unknown,0,"Account Executive, Vertical",StackAdapt,108000,148500,USA,https://jobicy.com/jobs/157631-account-executive-vertical
-jobicy,Cybersecurity,0,"Senior Associate, Fund Administration (Accounting)",Juniper Square,85000,98000,"Canada,  USA",https://jobicy.com/jobs/157625-senior-associate-fund-administration-accounting
-jobicy,Unknown,0,International Remote Yupik Interpreter,Language Services Associates,,,USA,https://jobicy.com/jobs/157620-international-remote-yupik-interpreter
-jobicy,Unknown,0,International Remote Kizigua Interpreter,Language Services Associates,,,USA,https://jobicy.com/jobs/157611-international-remote-kizigua-interpreter
-jobicy,Unknown,0,International Remote Bassa Interpreter,Language Services Associates,,,USA,https://jobicy.com/jobs/157602-international-remote-bassa-interpreter
-jobicy,Unknown,0,Customs & Trade Compliance Subject Matter Expert (Mexico),Welo Global,12,12,Mexico,https://jobicy.com/jobs/157574-customs-trade-compliance-subject-matter-expert-mexico
-jobicy,Engineering,0,"Staff Software Engineer, Machine Learning (Consumer Revenue)",Discord,272000,340000,USA,https://jobicy.com/jobs/157641-staff-software-engineer-machine-learning-consumer-revenue
-jobicy,Unknown,0,"Director, Product Management (Instore Selling)",Lightspeed Commerce,220000,250000,Canada,https://jobicy.com/jobs/157604-director-product-management-instore-selling
-jobicy,Unknown,0,Member of Technical Staff,Supabase,,,USA,https://jobicy.com/jobs/157594-member-of-technical-staff-2
-jobicy,Sales / SDR,0,Account Manager,QuinStreet,70000,100000,USA,https://jobicy.com/jobs/157582-account-manager-16
-jobicy,Sales / SDR,0,Account Manager (South Canterbury),Halter,,,New Zealand,https://jobicy.com/jobs/157552-account-manager-south-canterbury
-jobicy,Unknown,0,Territory Manager (Rockhampton),Halter,,,Australia,https://jobicy.com/jobs/157549-territory-manager-rockhampton
-jobicy,Unknown,0,Field Specialist (Oamaru),Halter,,,New Zealand,https://jobicy.com/jobs/157548-field-specialist-oamaru
-jobicy,Unknown,0,Field Operations Specialist (Queensland),Halter,,,Australia,https://jobicy.com/jobs/157545-field-operations-specialist-queensland
-jobicy,Unknown,0,Field Operations Specialist (Victoria),Halter,,,Australia,https://jobicy.com/jobs/157542-field-operations-specialist-victoria
-jobicy,Unknown,0,Enterprise Account Executive - Chicago,Kong Inc.,320000,400000,USA,https://jobicy.com/jobs/157623-enterprise-account-executive-chicago
-jobicy,Sysadmin / DevOps,0,Infrastructure Engineer/SRE,Cresta,,,Canada,https://jobicy.com/jobs/157619-infrastructure-engineer-sre
-jobicy,Unknown,0,Commercial Counsel - US,Elevenlabs,,,USA,https://jobicy.com/jobs/157617-commercial-counsel-us
-jobicy,Unknown,0,"Senior Revenue Operations Manager, Fund Administration",Juniper Square,116000,145000,USA,https://jobicy.com/jobs/157616-senior-revenue-operations-manager-fund-administration
-jobicy,Sales / SDR,0,Sales Development Representative - Strategics,Legion,70000,80000,USA,https://jobicy.com/jobs/157615-sales-development-representative-strategics
-jobicy,Engineering,0,Staff Solutions Engineer - AI Specialist,Kong Inc.,222000,250000,USA,https://jobicy.com/jobs/157614-staff-solutions-engineer-ai-specialist
-jobicy,Unknown,0,Commissions Analyst (Permanent work from home),Lightspeed Commerce,,,Philippines,https://jobicy.com/jobs/157613-commissions-analyst-permanent-work-from-home
-jobicy,Unknown,0,"Manager, Renewals",Tines,150000,170000,USA,https://jobicy.com/jobs/157609-manager-renewals-2
-jobicy,Unknown,0,Privacy Counsel,Elevenlabs,,,USA,https://jobicy.com/jobs/157608-privacy-counsel-2
-jobicy,Unknown,0,"Money Laundering Reporting Officer, Canada",Ramp,230000,315000,Canada,https://jobicy.com/jobs/157592-money-laundering-reporting-officer-canada
-jobicy,Engineering,0,"Senior Software Engineer, Data Platform",Algolia,67500,94000,France,https://jobicy.com/jobs/157521-senior-software-engineer-data-platform
-jobicy,AI / Vibe Dev,1,"Principal Product Manager, Agentic AI",Legion,280000,300000,USA,https://jobicy.com/jobs/157606-principal-product-manager-agentic-ai
-jobicy,Engineering,0,Staff Software Engineer,Juniper Square,190000,235000,"Canada,  USA",https://jobicy.com/jobs/157607-staff-software-engineer-13
-jobicy,Marketing,0,Growth Engineer,Cresta,160000,280000,USA,https://jobicy.com/jobs/157601-growth-engineer
-jobicy,Unknown,0,Systems Architect,Elevenlabs,,,USA,https://jobicy.com/jobs/157599-systems-architect
-jobicy,Data,0,Senior Data Engineer,WOO X,,,APAC,https://jobicy.com/jobs/157598-senior-data-engineer-6
-jobicy,Unknown,0,Senior Contracts Manager,Juniper Square,170000,210000,USA,https://jobicy.com/jobs/157597-senior-contracts-manager
-jobicy,Unknown,0,Enterprise Architect,Zip,233000,336000,USA,https://jobicy.com/jobs/157590-enterprise-architect
-jobicy,Support,0,Support Engineer (APAC - Weekends),Supabase,,,APAC,https://jobicy.com/jobs/157585-support-engineer-apac-weekends
-jobicy,Engineering,0,AI Solutions Engineer,Ramp,217000,298000,USA,https://jobicy.com/jobs/157583-ai-solutions-engineer
-jobicy,Sales / SDR,0,"Head of Business Development, LATAM",OpenAI,,,Brazil,https://jobicy.com/jobs/157571-head-of-business-development-latam
-jobicy,Data,0,Principal/Senior Clinical Data Scientist,Precision Medicine Group,,,"Hungary,  Poland,  Romania,  Serbia,  Slovakia,  Spain,  UK",https://jobicy.com/jobs/157558-principal-senior-clinical-data-scientist
-jobicy,Sales / SDR,0,"Manager, Business Development - Poland",Banyan Software,59000,78000,Poland,https://jobicy.com/jobs/157556-manager-business-development-poland
-jobicy,Data,0,Staff Analytics Engineer,Pleo,,,"Denmark,  Portugal,  Spain,  UK",https://jobicy.com/jobs/157554-staff-analytics-engineer-2
-jobicy,Unknown,0,Principal Biostatistician,Precision Medicine Group,,,"Hungary,  Poland,  Romania,  Serbia,  Slovakia,  UK",https://jobicy.com/jobs/157553-principal-biostatistician
-jobicy,Unknown,0,Certified Public Accountant,Manay CPA Inc.,,,USA,https://jobicy.com/jobs/157461-certified-public-accountant
-jobicy,Unknown,0,Enterprise Account Executive,TeamSnap,,,USA,https://jobicy.com/jobs/151754-enterprise-account-executive-14
-jobicy,Sales / SDR,0,Enterprise Sales Director- Southeast Region,Actian,,,USA,https://jobicy.com/jobs/151623-enterprise-sales-director-southeast-region
-jobicy,Sysadmin / DevOps,0,ERP System Administrator (Acumatica),Alimentiv,78000,130000,Canada,https://jobicy.com/jobs/151608-erp-system-administrator-acumatica
-jobicy,Cybersecurity,0,"Senior Manager, Paid Social B2B",Wpromote,84000,100000,USA,https://jobicy.com/jobs/149689-senior-manager-paid-social-b2b
-jobicy,Engineering,0,"Machine Learning Engineer, Core Engineering",Pinterest,138905,285982,USA,https://jobicy.com/jobs/157491-machine-learning-engineer-core-engineering
-jobicy,Sysadmin / DevOps,0,"Security Engineer, Infrastructure Security",OpenAI,230000,385000,USA,https://jobicy.com/jobs/151778-security-engineer-infrastructure-security
-jobicy,Cybersecurity,0,"Security Engineer, Agent Security",OpenAI,234400,385000,USA,https://jobicy.com/jobs/151775-security-engineer-agent-security
-jobicy,Engineering,0,ChatGPT Performance Engineer,OpenAI,325000,405000,USA,https://jobicy.com/jobs/151770-chatgpt-performance-engineer
-jobicy,Unknown,0,Enterprise Account Executive,Medely,113000,125000,USA,https://jobicy.com/jobs/151767-enterprise-account-executive-15
-jobicy,Engineering,0,"Technical Threat Investigator, Threat Intel Engineering",OpenAI,230000,385000,USA,https://jobicy.com/jobs/151752-technical-threat-investigator-threat-intel-engineering
-jobicy,Unknown,0,Electrician Career Coach,CourseCareers,50,1000,USA,https://jobicy.com/jobs/151745-electrician-career-coach
-jobicy,Unknown,0,HVAC Career Coach,CourseCareers,50,1000,USA,https://jobicy.com/jobs/151739-hvac-career-coach
-jobicy,Sales / SDR,0,Sales Development Representative Career Coach,CourseCareers,50,1000,USA,https://jobicy.com/jobs/151731-sales-development-representative-career-coach
-jobicy,Product / PM,0,Staff Product Manager,Future PLC,185000,220000,USA,https://jobicy.com/jobs/151710-staff-product-manager
-jobicy,Marketing,0,Sr Technical Marketing Manager - Alliances & Competitive Strategy,Obsidian Security,195000,212000,USA,https://jobicy.com/jobs/151687-sr-technical-marketing-manager-alliances-competitive-strategy
-jobicy,Sales / SDR,0,Internal Sales Representative - France,ChargePoint,,,"France,  UK",https://jobicy.com/jobs/151747-internal-sales-representative-france
+jobicy,Unknown,0,Territory Manager (Roma),Halter,,,Australia,https://jobicy.com/jobs/164889-territory-manager-roma-2
+jobicy,Unknown,0,Senior People Business Partner,Playson,,,Europe,https://jobicy.com/jobs/164888-senior-people-business-partner-4
+jobicy,QA / Testing,0,Manual QA Engineer (Game Client),Playson,,,Europe,https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3
+jobicy,Unknown,0,Senior Treasury Product Control Analyst,Monzo,56100,68000,UK,https://jobicy.com/jobs/164886-senior-treasury-product-control-analyst
+jobicy,Unknown,0,"Senior Manager, Supplier Performance (Vulnerable Customers)",Monzo,68400,86550,UK,https://jobicy.com/jobs/164885-senior-manager-supplier-performance-vulnerable-customers
+jobicy,Engineering,0,Senior Backend Engineer,Monzo,105000,135000,UK,https://jobicy.com/jobs/164883-senior-backend-engineer-16
+jobicy,Support,0,Customer Success Manager - EMEA,AppSamurai,,,Poland,https://jobicy.com/jobs/164882-customer-success-manager-emea-6
+jobicy,Unknown,0,Senior Producer,Scopely,,,UK,https://jobicy.com/jobs/164881-senior-producer
+jobicy,Data,0,"Manager, CCR Analytics",Tala,,,Philippines,https://jobicy.com/jobs/164880-manager-ccr-analytics
+jobicy,Unknown,0,"Head of Compliance Advisory - Payments and Mobile, (12 month fixed term contract)",Monzo,108700,120000,UK,https://jobicy.com/jobs/164879-head-of-compliance-advisory-payments-and-mobile-12-month-fixed-term-contract
+jobicy,Unknown,0,Credit Model Validation Manager,Monzo,79000,93000,UK,https://jobicy.com/jobs/164878-credit-model-validation-manager-2
+jobicy,Unknown,0,Sterrennacht Catalan - Audio Transcription Generalist,Welo Global,6,6,Spain,https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist
+jobicy,Unknown,0,Sterrennacht Catalan - Audio Transcription Adjudicator,Welo Global,6,6,Spain,https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator
+jobicy,Design (UI/UX),0,Senior German Patent Linguist,Welo Global,,,"France,  Germany,  Greece,  Ireland,  Italy,  Romania,  Spain,  UK",https://jobicy.com/jobs/164875-senior-german-patent-linguist
+jobicy,Design (UI/UX),0,Romanian Linguist,Welo Global,,,Romania,https://jobicy.com/jobs/164874-romanian-linguist
+jobicy,Unknown,0,Partner Lead Experience,Welo Global,,,"Argentina,  Mexico",https://jobicy.com/jobs/164873-partner-lead-experience
+jobicy,Unknown,0,MSR Project - Chinese Culture Expert,Welo Global,40,40,Australia,https://jobicy.com/jobs/164872-msr-project-chinese-culture-expert
+jobicy,Design (UI/UX),0,English to Spanish Latin America Automotive Linguist,Welo Global,,,"LATAM,  Europe",https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist
+jobicy,Design (UI/UX),0,"English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content",Welo Global,,,"Argentina,  Australia,  Austria,  Belgium,  Brazil,  Bulgaria,  Canada,  China,  Costa Rica,  Croatia,  Czechia,  Denmark,  Finland,  France,  Germany,  Greece,  Hong Kong,  Hungary,  Ireland,  Israel,  Italy,  Japan,  Lithuania,  Malaysia,  Mexico,  Netherlands,  New Zealand,  Norway,  Philippines,  Poland,  Portugal,  Romania,  Singapore,  South Korea,  Spain,  Sweden,  Switzerland,  Thailand,  Türkiye,  UAE,  UK,  USA,  Vietnam",https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2
+jobicy,QA / Testing,0,Ads Quality Rater - Bulgarian (Bulgaria),Welo Global,7,7,Bulgaria,https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3
+jobicy,Sales / SDR,0,Sales Development Representative (SDR),DeleteMe,45000,50000,USA,https://jobicy.com/jobs/164868-sales-development-representative-sdr-4
+jobicy,Unknown,0,Medical Science Liaison,Veracyte,162000,196000,USA,https://jobicy.com/jobs/164867-medical-science-liaison-2
+jobicy,Engineering,0,Staff AI Engineer,Nextiva,115000,200000,USA,https://jobicy.com/jobs/164866-staff-ai-engineer-3
+jobicy,Cybersecurity,0,Associate Director - FP&A Industrial: Manufacturing & Distribution - Private Equity Advisory,CrossCountry Consulting,,,USA,https://jobicy.com/jobs/164865-associate-director-fp-a-industrial-manufacturing-distribution-private-equity-advisory
+jobicy,Cybersecurity,0,Accounts Payable/Receivable Associate,Standard Bots,47000,67000,USA,https://jobicy.com/jobs/164864-accounts-payable-receivable-associate
+jobicy,Unknown,0,Territory Manager (North East Saskatchewan),Halter,160000,160000,Canada,https://jobicy.com/jobs/164863-territory-manager-north-east-saskatchewan
+jobicy,Product / PM,0,"Product Manager, Consumer",DeleteMe,,,USA,https://jobicy.com/jobs/164862-product-manager-consumer
+jobicy,Unknown,0,Business Intelligence Data Architect,Contentstack,75000,95000,"Netherlands,  Portugal",https://jobicy.com/jobs/164861-business-intelligence-data-architect-2
+jobicy,QA / Testing,0,Manager Software Test Automation,Veracyte,147000,163000,USA,https://jobicy.com/jobs/164860-manager-software-test-automation-2
+jobicy,Unknown,0,"CX Specialist, Mid-Market Accounts",Nextiva,90000,135000,USA,https://jobicy.com/jobs/164859-cx-specialist-mid-market-accounts
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - UK),EverAI,75000,125000,"Portugal,  UK",https://jobicy.com/jobs/164858-llm-engineer-post-training-remote-uk
+jobicy,Marketing,0,Affiliate Manager (Remote - Turkey),EverAI,30000,45000,Türkiye,https://jobicy.com/jobs/164857-affiliate-manager-remote-turkey
+jobicy,Marketing,0,Affiliate Manager (Remote - Bulgaria),EverAI,30000,45000,Bulgaria,https://jobicy.com/jobs/164856-affiliate-manager-remote-bulgaria
+jobicy,Unknown,0,Performance Marketer (Remote - Spain),EverAI,47000,65000,Spain,https://jobicy.com/jobs/164855-performance-marketer-remote-spain
+jobicy,Marketing,0,Affiliate Manager (Remote - Lithuania),EverAI,30000,45000,Lithuania,https://jobicy.com/jobs/164854-affiliate-manager-remote-lithuania
+jobicy,Sysadmin / DevOps,0,Site Reliability Engineer in Hardware Infrastructure,Nebius,,,Europe,https://jobicy.com/jobs/164853-site-reliability-engineer-in-hardware-infrastructure-2
+jobicy,Marketing,0,Affiliate Manager (Remote - UAE),EverAI,30000,45000,UAE,https://jobicy.com/jobs/164852-affiliate-manager-remote-uae
+jobicy,Unknown,0,Senior Technical Program Manager - New Data Center Launches,Nebius,,,Europe,https://jobicy.com/jobs/164851-senior-technical-program-manager-new-data-center-launches-2
+jobicy,Marketing,0,Affiliate Manager (Remote - Serbia),EverAI,30000,45000,Serbia,https://jobicy.com/jobs/164850-affiliate-manager-remote-serbia
+jobicy,Product / PM,0,Senior Technical Product Manager - Inference Platform,Nebius,,,Europe,https://jobicy.com/jobs/164849-senior-technical-product-manager-inference-platform
+jobicy,Marketing,0,Affiliate Manager (Remote - Poland),EverAI,30000,45000,Poland,https://jobicy.com/jobs/164848-affiliate-manager-remote-poland
+jobicy,Product / PM,0,Senior Technical Product Manager - AI Compute Platform,Nebius,,,Europe,https://jobicy.com/jobs/164847-senior-technical-product-manager-ai-compute-platform-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Netherlands),EverAI,75000,125000,"Netherlands,  Portugal",https://jobicy.com/jobs/164846-llm-engineer-post-training-remote-netherlands
+jobicy,Engineering,0,Senior Systems HPC Engineer,Nebius,,,Europe,https://jobicy.com/jobs/164845-senior-systems-hpc-engineer-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Poland),EverAI,75000,125000,"Poland,  Portugal",https://jobicy.com/jobs/164844-llm-engineer-post-training-remote-poland
+jobicy,Engineering,0,Senior System Engineer (CloudGate),Nebius,,,Europe,https://jobicy.com/jobs/164843-senior-system-engineer-cloudgate-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Germany),EverAI,75000,125000,"Germany,  Portugal",https://jobicy.com/jobs/164842-llm-engineer-post-training-remote-germany
+jobicy,Engineering,0,Senior Software Engineer (YDB Team),Nebius,,,Europe,https://jobicy.com/jobs/164841-senior-software-engineer-ydb-team-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - France),EverAI,75000,125000,"France,  Portugal",https://jobicy.com/jobs/164840-llm-engineer-post-training-remote-france
+jobicy,AI / Vibe Dev,1,Senior Software Engineer (Agentic Search) – Web Rendering (Chromium),Nebius,,,"Europe,  Israel",https://jobicy.com/jobs/164839-senior-software-engineer-agentic-search-web-rendering-chromium-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Italy),EverAI,75000,125000,"Italy,  Portugal",https://jobicy.com/jobs/164838-llm-engineer-post-training-remote-italy
+jobicy,Engineering,0,Senior Site Reliability Engineer — Token Factory (Inference Platform),Nebius,,,Europe,https://jobicy.com/jobs/164837-senior-site-reliability-engineer-token-factory-inference-platform-2
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Portugal),EverAI,75000,125000,"Portugal,  Spain",https://jobicy.com/jobs/164835-llm-engineer-post-training-remote-portugal
+jobicy,Sysadmin / DevOps,0,"Senior Site Reliability Engineer (SRE, Compute Node Team)",Nebius,,,Europe,https://jobicy.com/jobs/164834-senior-site-reliability-engineer-sre-compute-node-team-2
+jobicy,Cybersecurity,0,"Senior Software Engineer, Security Assurance | Germany | Remote",Grafana Labs,97034,116441,"Germany,  Ireland,  Spain,  Sweden,  UK",https://jobicy.com/jobs/164833-senior-software-engineer-security-assurance-germany-remote-2
+jobicy,Engineering,0,Engineering Manager (BR based only),Double,90000,170000,Brazil,https://jobicy.com/jobs/164832-engineering-manager-br-based-only
+jobicy,Engineering,0,LLM Engineer — Post-Training (Remote - Spain),EverAI,75000,125000,Spain,https://jobicy.com/jobs/164831-llm-engineer-post-training-remote-spain
+jobicy,Sysadmin / DevOps,0,Senior Site Reliability Engineer (SRE),Nebius,,,"Europe,  Israel",https://jobicy.com/jobs/164830-senior-site-reliability-engineer-sre-2
+jobicy,Engineering,0,Commercial Solutions Engineer | UK | Remote,Grafana Labs,106000,127500,UK,https://jobicy.com/jobs/164828-commercial-solutions-engineer-uk-remote
+jobicy,Unknown,0,Senior Revenue Ops,Alan,,,"Belgium,  France,  Spain",https://jobicy.com/jobs/164827-senior-revenue-ops-2
+jobicy,Marketing,0,Affiliate Manager (Remote - Greece),EverAI,30000,45000,Greece,https://jobicy.com/jobs/164826-affiliate-manager-remote-greece
+jobicy,Design (UI/UX),0,Executive Assistant - C-suite,Rithum,85000,130000,USA,https://jobicy.com/jobs/164825-executive-assistant-c-suite
+jobicy,Support,0,"Director, Client Support and Enablement",Vantage,140000,160000,Canada,https://jobicy.com/jobs/164824-director-client-support-and-enablement
+jobicy,Marketing,0,Affiliate Manager (Remote - UK),EverAI,30000,45000,UK,https://jobicy.com/jobs/164823-affiliate-manager-remote-uk
+jobicy,Marketing,0,"Director, Field Marketing",Rithum,125000,200000,USA,https://jobicy.com/jobs/164822-director-field-marketing
+jobicy,Engineering,0,"Staff Software Engineer, AI Automation and Workflows",AppOmni,200000,300000,USA,https://jobicy.com/jobs/164821-staff-software-engineer-ai-automation-and-workflows
+jobicy,Engineering,0,Vice President of Engineering,Vantage,200000,200000,Canada,https://jobicy.com/jobs/164820-vice-president-of-engineering
+jobicy,Unknown,0,Senior Solutions Consultant,Legion,130000,160000,USA,https://jobicy.com/jobs/164819-senior-solutions-consultant-5
+jobicy,Unknown,0,Registered Dietitian,Future PLC,45,60,USA,https://jobicy.com/jobs/164817-registered-dietitian
+jobicy,Unknown,0,Enterprise Account Executive,Doxel,220000,320000,USA,https://jobicy.com/jobs/164816-enterprise-account-executive-43
+jobicy,Unknown,0,"Finance Director, R&D",Juniper Square,175000,220000,USA,https://jobicy.com/jobs/164815-finance-director-r-d
+jobicy,Sales / SDR,0,Enterprise Sales Development Representative,PeakMetrics,70000,80000,USA,https://jobicy.com/jobs/164814-enterprise-sales-development-representative-3
+jobicy,Unknown,0,"Finance Functional Lead, Oracle Fusion Cloud",Natera,161500,195400,USA,https://jobicy.com/jobs/164813-finance-functional-lead-oracle-fusion-cloud-2
+jobicy,Sales / SDR,0,Account Manager,Vantage,120000,160000,Canada,https://jobicy.com/jobs/164811-account-manager-20
+jobicy,Cybersecurity,0,Senior Associate Product Manager,Solace,100000,125000,USA,https://jobicy.com/jobs/164810-senior-associate-product-manager
+jobicy,Unknown,0,Account Executive (Enterprise),PeakMetrics,137000,155000,USA,https://jobicy.com/jobs/164808-account-executive-enterprise-6
+jobicy,Engineering,0,Bioinformatics Scientist (Oncology Product Development),Natera,101800,127300,USA,https://jobicy.com/jobs/164807-bioinformatics-scientist-oncology-product-development
+jobicy,Support,0,Customer Success Manager,Vantage,80000,120000,Canada,https://jobicy.com/jobs/164805-customer-success-manager-68
+jobicy,Product / PM,0,Product Manager,Solace,125000,160000,USA,https://jobicy.com/jobs/164804-product-manager-16
+jobicy,Cybersecurity,0,"Associate, Fund Administration (Intern)",Juniper Square,25,25,USA,https://jobicy.com/jobs/164803-associate-fund-administration-intern
+jobicy,Cybersecurity,0,Principal Product Security Engineer,Cribl,265000,320000,USA,https://jobicy.com/jobs/164802-principal-product-security-engineer-2
+jobicy,Cybersecurity,0,Sr. Security Operations Manager,Carrot,167000,187000,USA,https://jobicy.com/jobs/164801-sr-security-operations-manager
+jobicy,Unknown,0,Actuarial Manager,Lemonade,150000,170000,USA,https://jobicy.com/jobs/164799-actuarial-manager-2
+jobicy,Unknown,0,"Partner Business Manager, Midwest",Cribl,120000,135000,USA,https://jobicy.com/jobs/164798-partner-business-manager-midwest
+jobicy,Unknown,0,"SIU Investigator, Auto Claims",Lemonade,70000,80000,USA,https://jobicy.com/jobs/164795-siu-investigator-auto-claims-2
+jobicy,Unknown,0,Digital Onboarding Specialist I - Lisbon / Madrid,Pleo,,,"Portugal,  Spain",https://jobicy.com/jobs/164793-digital-onboarding-specialist-i-lisbon-madrid-2
+jobicy,Cybersecurity,0,"Director, Product Management (Security)",Cribl,275000,310000,USA,https://jobicy.com/jobs/164792-director-product-management-security-2
+jobicy,Unknown,0,"Corporate Counsel, Commercial",Carrot,140000,160000,USA,https://jobicy.com/jobs/164790-corporate-counsel-commercial
+jobicy,Unknown,0,Sr. Compliance Analyst,Lemonade,90000,103500,USA,https://jobicy.com/jobs/164789-sr-compliance-analyst-2
+jobicy,Sales / SDR,0,Regional Sales Manager - LATAM,Echodyne,130000,160000,USA,https://jobicy.com/jobs/164788-regional-sales-manager-latam
+jobicy,Unknown,0,Event Coordinator - Magdeburg,Fever,,,Germany,https://jobicy.com/jobs/164787-event-coordinator-magdeburg
+jobicy,Engineering,0,Senior Site Reliability Engineer (DevTools),Nebius,,,"Europe,  Israel",https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2
+jobicy,Marketing,0,Affiliate Manager (Remote - France),EverAI,30000,45000,France,https://jobicy.com/jobs/164784-affiliate-manager-remote-france
+jobicy,Unknown,0,Event Coordinator - Karlsruhe,Fever,,,Germany,https://jobicy.com/jobs/164783-event-coordinator-karlsruhe
+jobicy,Sysadmin / DevOps,0,"Staff DevOps Engineer, AI Security",Zscaler,,,Netherlands,https://jobicy.com/jobs/164781-staff-devops-engineer-ai-security
+jobicy,AI / Vibe Dev,1,Senior ML Engineer (Agentic Search),Nebius,,,Europe,https://jobicy.com/jobs/164780-senior-ml-engineer-agentic-search-2
+jobicy,Marketing,0,Affiliate Manager (Remote - Romania),EverAI,30000,45000,Romania,https://jobicy.com/jobs/164779-affiliate-manager-remote-romania
+jobicy,Unknown,0,Event Coordinator - Hannover,Fever,,,Germany,https://jobicy.com/jobs/164778-event-coordinator-hannover
+jobicy,Sales / SDR,0,Sales Account Executive,Zscaler,1085000,1550000,Sweden,https://jobicy.com/jobs/164776-sales-account-executive-3
+jobicy,Engineering,0,"Senior Machine Learning Engineer, LLM Inference Optimization",Nebius,,,"Europe,  Israel",https://jobicy.com/jobs/164775-senior-machine-learning-engineer-llm-inference-optimization-2
 arcdev,Cybersecurity,0,Security Analyst (SOC),Guardrails AI,80000,110000,Remote,https://example.com/job/arc-221
 arcdev,Data,0,Data Engineer (SQL / ETL),Pipelineworks,95000,130000,Remote,https://example.com/job/arc-222
 arcdev,Engineering,0,Frontend Engineer (React),Nimbusdev,90000,120000,Remote,https://example.com/job/arc-223
