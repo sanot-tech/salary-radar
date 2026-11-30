@@ -1,13 +1,13 @@
 {
-  "total": 293,
-  "vibe_total": 11,
-  "vibe_share": 0.04,
+  "total": 292,
+  "vibe_total": 9,
+  "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
     "workingnomads": 36,
     "aidevboard": 20,
-    "remotive": 16,
+    "remotive": 15,
     "nocodejobs": 14,
     "arcdev": 4,
     "himalayas": 3
@@ -15,39 +15,39 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 10,
-      "companies": 6,
-      "vibe_count": 10,
+      "count": 8,
+      "companies": 5,
+      "vibe_count": 8,
       "vibe_share": 1.0,
       "salary_min_median": 65000,
       "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
         "programming",
         "ai agents",
         "n8n",
         "bubble",
         "llm",
         "prompt",
-        "rag"
+        "rag",
+        "q"
       ]
     },
     {
       "role": "Engineering",
-      "count": 64,
-      "companies": 41,
+      "count": 52,
+      "companies": 37,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 125300,
-      "salary_max_median": 192000,
-      "top_company": "EverAI",
+      "salary_min_median": 175000,
+      "salary_max_median": 246000,
+      "top_company": "Proxify",
       "top_tags": [
-        "Full-Time",
         "programming",
         "a",
         "e",
         "r",
+        "Full-Time",
         "agents",
         "c",
         "n"
@@ -55,28 +55,28 @@
     },
     {
       "role": "QA / Testing",
-      "count": 8,
-      "companies": 6,
+      "count": 6,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 73503,
-      "salary_max_median": 81503,
+      "salary_min_median": 7,
+      "salary_max_median": 35,
       "top_company": "TELUS Digital",
       "top_tags": [
         "a",
         "n",
         "r",
         "c",
-        "Full-Time",
         "s",
         "p",
-        "i"
+        "i",
+        "h"
       ]
     },
     {
       "role": "Data",
-      "count": 19,
-      "companies": 12,
+      "count": 18,
+      "companies": 11,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 166150,
@@ -89,14 +89,14 @@
         "d",
         "t",
         "sql",
-        "llm",
-        "agents"
+        "agents",
+        "llm"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 2,
-      "companies": 1,
+      "count": 3,
+      "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -106,22 +106,22 @@
         "a",
         "n",
         "e",
+        "programming",
         "j",
         "p",
         "s",
-        "d",
-        "t"
+        "d"
       ]
     },
     {
       "role": "Support",
       "count": 12,
-      "companies": 11,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 92000,
-      "salary_max_median": 120000,
-      "top_company": "Vantage",
+      "salary_min_median": 58000,
+      "salary_max_median": 63500,
+      "top_company": "NielsenIQ",
       "top_tags": [
         "customer support",
         "Full-Time",
@@ -135,56 +135,56 @@
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
-      "companies": 4,
+      "count": 3,
+      "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 225000,
       "salary_max_median": 300000,
-      "top_company": "Nebius",
+      "top_company": "Proxify",
       "top_tags": [
-        "Full-Time",
         "d",
         "e",
         "v",
         "o",
         "p",
         "s",
-        "agents"
+        "llm",
+        "distributed-systems"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 14,
-      "companies": 13,
+      "count": 12,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 98517,
-      "salary_max_median": 120720,
-      "top_company": "Cribl",
+      "salary_min_median": 97034,
+      "salary_max_median": 116441,
+      "top_company": "SGS",
       "top_tags": [
         "Full-Time",
         "security",
         "sales",
         "programming",
-        "marketing",
-        "Internship",
         "soc",
-        "english"
+        "english",
+        "alignment",
+        "agents"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 13,
-      "companies": 6,
+      "count": 11,
+      "companies": 7,
       "vibe_count": 1,
-      "vibe_share": 0.08,
+      "vibe_share": 0.09,
       "salary_min_median": 80000,
-      "salary_max_median": 130000,
+      "salary_max_median": 140000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
-        "Contract",
+        "exec",
         "sales",
         "recruiting",
         "hr",
@@ -195,13 +195,13 @@
     },
     {
       "role": "Product / PM",
-      "count": 7,
-      "companies": 6,
+      "count": 8,
+      "companies": 8,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 216000,
-      "salary_max_median": 247650,
-      "top_company": "Nebius",
+      "salary_min_median": 147000,
+      "salary_max_median": 164000,
+      "top_company": "Paxos",
       "top_tags": [
         "Full-Time",
         "product"
@@ -209,16 +209,16 @@
     },
     {
       "role": "Sales / SDR",
-      "count": 23,
-      "companies": 20,
+      "count": 31,
+      "companies": 28,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 85000,
-      "salary_max_median": 110000,
+      "salary_max_median": 109250,
       "top_company": "Intuitive",
       "top_tags": [
-        "sales",
         "Full-Time",
+        "sales",
         "s",
         "programming",
         "e",
@@ -229,44 +229,46 @@
     },
     {
       "role": "Marketing",
-      "count": 20,
-      "companies": 9,
+      "count": 12,
+      "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 30000,
-      "salary_max_median": 45000,
-      "top_company": "EverAI",
+      "salary_min_median": 127500,
+      "salary_max_median": 182500,
+      "top_company": "TELUS Digital",
       "top_tags": [
-        "Contract",
-        "Full-Time",
         "marketing",
         "AI/ML",
         "n",
         "a",
         "android",
-        "ios"
+        "ios",
+        "social media",
+        "research"
       ]
     },
     {
       "role": "HR",
-      "count": 1,
-      "companies": 1,
+      "count": 5,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "TRM Labs",
+      "salary_min_median": 77500,
+      "salary_max_median": 92500,
+      "top_company": "Later",
       "top_tags": [
-        "exec"
+        "Full-Time",
+        "exec",
+        "Contract"
       ]
     },
     {
       "role": "Unknown",
-      "count": 93,
-      "companies": 66,
+      "count": 111,
+      "companies": 78,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 123000,
+      "salary_min_median": 132000,
       "salary_max_median": 160000,
       "top_company": "Vultr",
       "top_tags": [
@@ -275,16 +277,16 @@
         "programming",
         "marketing",
         "customer support",
-        "insurance",
         "Contract",
-        "e"
+        "insurance",
+        "Part-Time"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 6,
-      "vibe": 6,
+      "count": 4,
+      "vibe": 4,
       "enabled": true
     },
     "prompt_eng": {
