@@ -1,13 +1,13 @@
 {
-  "total": 292,
-  "vibe_total": 10,
+  "total": 291,
+  "vibe_total": 8,
   "vibe_share": 0.03,
   "by_source": {
     "jobicy": 100,
     "remoteok": 99,
     "workingnomads": 37,
     "aidevboard": 20,
-    "remotive": 15,
+    "remotive": 14,
     "nocodejobs": 14,
     "arcdev": 4,
     "himalayas": 3
@@ -15,32 +15,32 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 9,
-      "companies": 5,
-      "vibe_count": 9,
+      "count": 7,
+      "companies": 4,
+      "vibe_count": 7,
       "vibe_share": 1.0,
       "salary_min_median": 65000,
       "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
         "ai agents",
         "n8n",
         "bubble",
         "llm",
         "prompt",
         "rag",
-        "q"
+        "q",
+        "a"
       ]
     },
     {
       "role": "Engineering",
-      "count": 60,
-      "companies": 45,
+      "count": 69,
+      "companies": 46,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 161000,
-      "salary_max_median": 230000,
+      "salary_min_median": 168888,
+      "salary_max_median": 228500,
       "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
@@ -55,42 +55,42 @@
     },
     {
       "role": "QA / Testing",
-      "count": 5,
-      "companies": 3,
+      "count": 8,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
+      "salary_min_median": 11493591,
+      "salary_max_median": 15543702,
       "top_company": "TELUS Digital",
       "top_tags": [
+        "Full-Time",
         "a",
         "n",
         "r",
         "c",
         "s",
         "p",
-        "i",
-        "h"
+        "i"
       ]
     },
     {
       "role": "Data",
-      "count": 14,
+      "count": 12,
       "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 137685,
-      "salary_max_median": 171100,
+      "salary_min_median": 155000,
+      "salary_max_median": 185000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
         "e",
-        "Full-Time",
         "d",
         "t",
         "i",
         "n",
-        "g"
+        "g",
+        "sql"
       ]
     },
     {
@@ -115,22 +115,22 @@
     },
     {
       "role": "Support",
-      "count": 9,
-      "companies": 8,
+      "count": 7,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 64500,
-      "salary_max_median": 99000,
-      "top_company": "Pantheon Systems, Inc",
+      "salary_min_median": 800000,
+      "salary_max_median": 900000,
+      "top_company": "JumpCloud",
       "top_tags": [
-        "customer support",
         "Full-Time",
         "azure",
         "cisco",
         "security",
         "video",
         "documentation",
-        "hardware"
+        "hardware",
+        "helpdesk"
       ]
     },
     {
@@ -139,8 +139,8 @@
       "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 250000,
-      "salary_max_median": 300000,
+      "salary_min_median": 227500,
+      "salary_max_median": 285000,
       "top_company": "Proxify",
       "top_tags": [
         "cloud",
@@ -155,136 +155,136 @@
     },
     {
       "role": "Cybersecurity",
-      "count": 11,
-      "companies": 10,
+      "count": 16,
+      "companies": 14,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 200000,
-      "salary_max_median": 250000,
-      "top_company": "Anthropic",
+      "salary_min_median": 176400,
+      "salary_max_median": 259200,
+      "top_company": "Melotech",
       "top_tags": [
         "Full-Time",
         "security",
-        "marketing",
         "alignment",
         "cloud",
         "llm",
-        "sales",
-        "programming"
+        "programming",
+        "marketing",
+        "sales"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 18,
-      "companies": 12,
+      "count": 16,
+      "companies": 11,
       "vibe_count": 1,
       "vibe_share": 0.06,
-      "salary_min_median": 159500,
-      "salary_max_median": 192000,
+      "salary_min_median": 60,
+      "salary_max_median": 70,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
         "Contract",
-        "sales",
+        "exec",
+        "devops",
         "design",
+        "sales",
+        "Part-Time",
         "recruiting",
-        "hr",
-        "sourcing",
-        "u"
+        "hr"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 11,
-      "companies": 10,
+      "count": 12,
+      "companies": 11,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 170000,
-      "salary_max_median": 280000,
+      "salary_max_median": 265000,
       "top_company": "Glean",
       "top_tags": [
         "Full-Time",
         "programming",
         "marketing",
-        "cloud",
-        "agents",
         "llm",
-        "fintech",
-        "healthcare"
+        "agents",
+        "cloud",
+        "product",
+        "exec"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 21,
-      "companies": 17,
+      "count": 24,
+      "companies": 22,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 116900,
-      "salary_max_median": 158200,
-      "top_company": "Twilio",
+      "salary_min_median": 92500,
+      "salary_max_median": 149600,
+      "top_company": "Hopper",
       "top_tags": [
-        "sales",
-        "customer support",
         "Full-Time",
+        "sales",
         "s",
         "e",
         "l",
         "programming",
-        "product"
+        "CRM",
+        "google sheets"
       ]
     },
     {
       "role": "Marketing",
-      "count": 20,
-      "companies": 17,
+      "count": 14,
+      "companies": 13,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 156000,
-      "salary_max_median": 217875,
+      "salary_min_median": 160000,
+      "salary_max_median": 220000,
       "top_company": "TELUS Digital",
       "top_tags": [
-        "marketing",
         "Full-Time",
+        "marketing",
         "AI/ML",
+        "research",
+        "programming",
         "android",
         "ios",
-        "social media",
-        "research",
-        "customer support"
+        "social media"
       ]
     },
     {
       "role": "HR",
-      "count": 3,
+      "count": 2,
       "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 175000,
-      "salary_max_median": 200000,
-      "top_company": "Lyra Health",
+      "salary_min_median": 130000,
+      "salary_max_median": 160000,
+      "top_company": "ONE",
       "top_tags": [
-        "Full-Time",
+        "programming",
         "other"
       ]
     },
     {
       "role": "Unknown",
-      "count": 102,
-      "companies": 64,
+      "count": 95,
+      "companies": 71,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 150000,
-      "salary_max_median": 165000,
-      "top_company": "Welo Global",
+      "salary_min_median": 130000,
+      "salary_max_median": 166500,
+      "top_company": "ClickHouse",
       "top_tags": [
         "Full-Time",
         "sales",
-        "Contract",
         "programming",
-        "customer support",
         "e",
         "i",
-        "s"
+        "exec",
+        "s",
+        "devops"
       ]
     }
   ],
@@ -295,8 +295,8 @@
       "enabled": true
     },
     "prompt_eng": {
-      "count": 3,
-      "vibe": 3,
+      "count": 1,
+      "vibe": 1,
       "enabled": true
     },
     "builders": {
