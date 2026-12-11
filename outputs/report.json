@@ -1,62 +1,62 @@
 {
-  "total": 295,
-  "vibe_total": 11,
-  "vibe_share": 0.04,
+  "total": 292,
+  "vibe_total": 9,
+  "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 40,
+    "workingnomads": 38,
     "aidevboard": 20,
-    "remotive": 14,
     "nocodejobs": 14,
+    "remotive": 13,
     "arcdev": 4,
     "himalayas": 3
   },
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 10,
-      "companies": 6,
-      "vibe_count": 10,
+      "count": 8,
+      "companies": 5,
+      "vibe_count": 8,
       "vibe_share": 1.0,
-      "salary_min_median": 110000,
-      "salary_max_median": 139500,
+      "salary_min_median": 65000,
+      "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "llm",
-        "agents",
-        "healthcare",
-        "speech",
-        "payments",
         "programming",
         "ai agents",
-        "n8n"
+        "n8n",
+        "bubble",
+        "llm",
+        "prompt",
+        "rag",
+        "q"
       ]
     },
     {
       "role": "Engineering",
-      "count": 68,
-      "companies": 49,
+      "count": 70,
+      "companies": 46,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 170000,
-      "salary_max_median": 219000,
-      "top_company": "Proxify",
+      "salary_min_median": 191000,
+      "salary_max_median": 254000,
+      "top_company": "Temporal Technologies",
       "top_tags": [
         "Full-Time",
         "programming",
+        "agents",
+        "cloud",
         "a",
+        "robotics",
         "e",
-        "c",
-        "pytorch",
-        "mlops",
-        "s"
+        "payments"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 6,
-      "companies": 4,
+      "count": 5,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -75,12 +75,12 @@
     },
     {
       "role": "Data",
-      "count": 13,
-      "companies": 10,
+      "count": 10,
+      "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 92500,
-      "salary_max_median": 140000,
+      "salary_min_median": 95000,
+      "salary_max_median": 130000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
@@ -89,8 +89,8 @@
         "t",
         "i",
         "sql",
-        "Full-Time",
-        "n"
+        "n",
+        "g"
       ]
     },
     {
@@ -115,79 +115,77 @@
     },
     {
       "role": "Support",
-      "count": 12,
+      "count": 13,
       "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 130900,
-      "salary_max_median": 170000,
-      "top_company": "Avetta, LLC",
+      "salary_min_median": 53500,
+      "salary_max_median": 65500,
+      "top_company": "Harvey",
       "top_tags": [
         "Full-Time",
         "customer support",
-        "pytorch",
-        "embeddings",
-        "rag",
-        "gpu",
-        "llm",
-        "fine-tuning"
+        "jira",
+        "saas",
+        "sys admin",
+        "python",
+        "technical",
+        "dev"
       ]
     },
     {
       "role": "Sysadmin / DevOps",
       "count": 9,
-      "companies": 5,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 180000,
-      "salary_max_median": 220000,
+      "salary_min_median": 176000,
+      "salary_max_median": 231000,
       "top_company": "Intermedia",
       "top_tags": [
-        "devops",
         "p",
+        "devops",
         "d",
         "e",
         "v",
         "o",
         "s",
-        "programming"
+        "Full-Time"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 22,
-      "companies": 17,
+      "count": 19,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 110000,
-      "salary_max_median": 152000,
-      "top_company": "Grafana Labs",
+      "salary_min_median": 100000,
+      "salary_max_median": 129000,
+      "top_company": "Agile Defense",
       "top_tags": [
         "Full-Time",
+        "devops",
         "technical",
         "customer support",
         "marketing",
         "exec",
         "medical",
-        "digital nomad",
-        "infosec"
+        "digital nomad"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 14,
-      "companies": 9,
+      "count": 11,
+      "companies": 7,
       "vibe_count": 1,
-      "vibe_share": 0.07,
-      "salary_min_median": 80000,
-      "salary_max_median": 112500,
+      "vibe_share": 0.09,
+      "salary_min_median": 50000,
+      "salary_max_median": 65000,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "product",
         "Full-Time",
-        "programming",
         "exec",
-        "design",
+        "Part-Time",
         "recruiting",
         "hr",
         "sourcing"
@@ -195,32 +193,38 @@
     },
     {
       "role": "Product / PM",
-      "count": 4,
-      "companies": 4,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 140000,
-      "salary_max_median": 160440,
-      "top_company": "Experian",
+      "salary_min_median": 168000,
+      "salary_max_median": 175000,
+      "top_company": "Midstream Health",
       "top_tags": [
-        "product",
-        "Full-Time"
+        "Full-Time",
+        "product manager",
+        "exec",
+        "sys admin",
+        "dev",
+        "travel",
+        "finance",
+        "c"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 20,
-      "companies": 17,
+      "count": 26,
+      "companies": 23,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 100000,
+      "salary_min_median": 115000,
       "salary_max_median": 125000,
       "top_company": "Valsoft Corporation",
       "top_tags": [
         "sales",
         "Full-Time",
-        "s",
         "marketing",
+        "s",
         "l",
         "e",
         "dev",
@@ -229,12 +233,12 @@
     },
     {
       "role": "Marketing",
-      "count": 13,
-      "companies": 11,
+      "count": 18,
+      "companies": 15,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 145000,
-      "salary_max_median": 172500,
+      "salary_min_median": 140000,
+      "salary_max_median": 180000,
       "top_company": "Loadsmart",
       "top_tags": [
         "marketing",
@@ -248,43 +252,30 @@
       ]
     },
     {
-      "role": "HR",
-      "count": 1,
-      "companies": 1,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "Supabase",
-      "top_tags": [
-        "Full-Time"
-      ]
-    },
-    {
       "role": "Unknown",
-      "count": 100,
-      "companies": 76,
+      "count": 95,
+      "companies": 79,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 97965,
-      "salary_max_median": 121721,
-      "top_company": "AECOM",
+      "salary_min_median": 105000,
+      "salary_max_median": 131400,
+      "top_company": "Qualtrics",
       "top_tags": [
         "Full-Time",
-        "other",
+        "marketing",
+        "sales",
         "customer support",
         "exec",
-        "e",
-        "marketing",
-        "programming",
-        "sales"
+        "finance",
+        "other",
+        "programming"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 6,
-      "vibe": 6,
+      "count": 4,
+      "vibe": 4,
       "enabled": true
     },
     "prompt_eng": {
