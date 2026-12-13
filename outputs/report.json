@@ -1,11 +1,11 @@
 {
-  "total": 290,
-  "vibe_total": 11,
-  "vibe_share": 0.04,
+  "total": 289,
+  "vibe_total": 8,
+  "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 37,
+    "workingnomads": 36,
     "aidevboard": 20,
     "nocodejobs": 14,
     "remotive": 12,
@@ -15,11 +15,11 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 10,
-      "companies": 7,
-      "vibe_count": 10,
+      "count": 7,
+      "companies": 4,
+      "vibe_count": 7,
       "vibe_share": 1.0,
-      "salary_min_median": 110000,
+      "salary_min_median": 70000,
       "salary_max_median": 99000,
       "top_company": "NoCodeJobs",
       "top_tags": [
@@ -29,18 +29,17 @@
         "bubble",
         "llm",
         "prompt",
-        "rag",
-        "q"
+        "rag"
       ]
     },
     {
       "role": "Engineering",
-      "count": 65,
-      "companies": 46,
+      "count": 72,
+      "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 170000,
-      "salary_max_median": 212500,
+      "salary_max_median": 204000,
       "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
@@ -49,54 +48,54 @@
         "a",
         "e",
         "s",
-        "robotics",
-        "r"
+        "generative-ai",
+        "distributed-systems"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 10,
-      "companies": 6,
+      "count": 5,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 135000,
-      "salary_max_median": 160000,
-      "top_company": "Lingaro",
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "TELUS Digital",
       "top_tags": [
-        "Full-Time",
         "a",
         "r",
         "n",
         "c",
         "p",
         "i",
-        "g"
+        "g",
+        "s"
       ]
     },
     {
       "role": "Data",
-      "count": 19,
-      "companies": 10,
+      "count": 9,
+      "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 115000,
-      "salary_max_median": 135000,
-      "top_company": "Lingaro",
+      "salary_min_median": 160000,
+      "salary_max_median": 200000,
+      "top_company": "Proxify",
       "top_tags": [
-        "Full-Time",
         "a",
         "e",
-        "Contract",
         "d",
         "t",
         "i",
-        "sql"
+        "payments",
+        "data-science",
+        "n"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 4,
-      "companies": 2,
+      "count": 3,
+      "companies": 1,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -108,23 +107,23 @@
         "e",
         "d",
         "t",
-        "Full-Time",
         "j",
-        "p"
+        "p",
+        "s"
       ]
     },
     {
       "role": "Support",
-      "count": 9,
-      "companies": 9,
+      "count": 6,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 59520,
-      "salary_max_median": 74400,
-      "top_company": "CertifyOS",
+      "salary_min_median": 44960,
+      "salary_max_median": 52460,
+      "top_company": "Lyra Health",
       "top_tags": [
-        "Full-Time",
         "customer support",
+        "Full-Time",
         "jira",
         "saas",
         "sys admin",
@@ -135,52 +134,52 @@
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
+      "count": 5,
       "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 280000,
-      "salary_max_median": 320000,
-      "top_company": "Intermedia",
+      "salary_min_median": 180500,
+      "salary_max_median": 214000,
+      "top_company": "Proxify",
       "top_tags": [
         "p",
-        "devops",
         "d",
         "e",
         "v",
         "o",
         "s",
+        "Full-Time",
         "mlops"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 10,
-      "companies": 9,
+      "count": 11,
+      "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 87575,
-      "salary_max_median": 130000,
+      "salary_min_median": 80000,
+      "salary_max_median": 110000,
       "top_company": "Proxify",
       "top_tags": [
-        "devops",
+        "Full-Time",
         "technical",
         "customer support",
         "marketing",
         "exec",
         "medical",
         "digital nomad",
-        "Full-Time"
+        "s"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 8,
-      "companies": 4,
+      "count": 13,
+      "companies": 6,
       "vibe_count": 1,
-      "vibe_share": 0.12,
-      "salary_min_median": 75000,
-      "salary_max_median": 282500,
+      "vibe_share": 0.08,
+      "salary_min_median": 96000,
+      "salary_max_median": 125000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
@@ -189,45 +188,45 @@
         "sourcing",
         "agents",
         "cloud",
-        "infrastructure",
-        "platform"
+        "platform",
+        "infrastructure"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 10,
-      "companies": 9,
+      "count": 4,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 152000,
-      "salary_max_median": 232000,
-      "top_company": "Dropbox",
+      "salary_min_median": 106000,
+      "salary_max_median": 146000,
+      "top_company": "Lyra Health",
       "top_tags": [
         "Full-Time",
-        "payments",
-        "distributed-systems",
-        "cloud",
-        "llm",
-        "agents",
+        "programming",
         "product manager",
-        "exec"
+        "exec",
+        "sys admin",
+        "dev",
+        "travel",
+        "finance"
       ]
     },
     {
       "role": "Sales / SDR",
       "count": 21,
-      "companies": 17,
+      "companies": 18,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 140000,
-      "salary_max_median": 155000,
-      "top_company": "M-Files",
+      "salary_min_median": 240000,
+      "salary_max_median": 270000,
+      "top_company": "Trackman A/S",
       "top_tags": [
         "sales",
         "Full-Time",
         "marketing",
         "s",
-        "Contract",
+        "exec",
         "l",
         "e",
         "dev"
@@ -235,13 +234,13 @@
     },
     {
       "role": "Marketing",
-      "count": 16,
-      "companies": 13,
+      "count": 18,
+      "companies": 16,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 118500,
-      "salary_max_median": 148000,
-      "top_company": "Loadsmart",
+      "salary_min_median": 173000,
+      "salary_max_median": 219500,
+      "top_company": "Qualtrics",
       "top_tags": [
         "marketing",
         "Full-Time",
@@ -254,34 +253,21 @@
       ]
     },
     {
-      "role": "HR",
-      "count": 2,
-      "companies": 1,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "Truelogic",
-      "top_tags": [
-        "Full-Time"
-      ]
-    },
-    {
       "role": "Unknown",
-      "count": 99,
-      "companies": 74,
+      "count": 115,
+      "companies": 81,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 150000,
-      "salary_max_median": 215000,
-      "top_company": "Ergomed",
+      "salary_min_median": 138500,
+      "salary_max_median": 170000,
+      "top_company": "SentiLink",
       "top_tags": [
         "Full-Time",
         "sales",
-        "marketing",
-        "exec",
         "other",
+        "marketing",
         "customer support",
+        "exec",
         "finance",
         "e"
       ]
@@ -289,8 +275,8 @@
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 5,
-      "vibe": 5,
+      "count": 4,
+      "vibe": 4,
       "enabled": true
     },
     "prompt_eng": {
@@ -309,8 +295,8 @@
       "enabled": true
     },
     "ai_product": {
-      "count": 1,
-      "vibe": 1,
+      "count": 0,
+      "vibe": 0,
       "enabled": true
     }
   }
