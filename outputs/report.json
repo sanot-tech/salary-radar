@@ -1,14 +1,14 @@
 {
-  "total": 290,
+  "total": 291,
   "vibe_total": 8,
   "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 37,
+    "workingnomads": 39,
     "aidevboard": 20,
     "nocodejobs": 14,
-    "remotive": 12,
+    "remotive": 11,
     "arcdev": 4,
     "himalayas": 3
   },
@@ -23,33 +23,34 @@
       "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
+        "coordinator",
+        "exec",
+        "ops",
+        "sales",
+        "medical",
         "ai agents",
         "n8n",
-        "bubble",
-        "llm",
-        "prompt",
-        "rag"
+        "bubble"
       ]
     },
     {
       "role": "Engineering",
-      "count": 69,
-      "companies": 48,
+      "count": 66,
+      "companies": 50,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 150000,
-      "salary_max_median": 200000,
+      "salary_min_median": 180000,
+      "salary_max_median": 230000,
       "top_company": "Proxify",
       "top_tags": [
         "programming",
         "Full-Time",
         "a",
-        "agents",
         "e",
-        "s",
-        "generative-ai",
-        "distributed-systems"
+        "llm",
+        "r",
+        "t",
+        "s"
       ]
     },
     {
@@ -58,18 +59,18 @@
       "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 165000,
-      "salary_max_median": 185000,
+      "salary_min_median": 130000,
+      "salary_max_median": 150000,
       "top_company": "TELUS Digital",
       "top_tags": [
         "a",
         "r",
         "n",
         "c",
-        "Full-Time",
         "p",
         "i",
-        "g"
+        "g",
+        "s"
       ]
     },
     {
@@ -78,8 +79,8 @@
       "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 127500,
-      "salary_max_median": 165000,
+      "salary_min_median": 120000,
+      "salary_max_median": 160000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
@@ -87,9 +88,9 @@
         "d",
         "t",
         "i",
-        "payments",
-        "data-science",
-        "n"
+        "Full-Time",
+        "n",
+        "g"
       ]
     },
     {
@@ -114,16 +115,16 @@
     },
     {
       "role": "Support",
-      "count": 10,
-      "companies": 9,
+      "count": 8,
+      "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 80000,
-      "salary_max_median": 80000,
+      "salary_min_median": 40000,
+      "salary_max_median": 55000,
       "top_company": "Samsara",
       "top_tags": [
-        "Full-Time",
         "customer support",
+        "Full-Time",
         "jira",
         "saas",
         "sys admin",
@@ -134,154 +135,150 @@
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
-      "companies": 5,
+      "count": 4,
+      "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 192891,
-      "salary_max_median": 231469,
-      "top_company": "Grafana Labs",
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "lemon.io",
       "top_tags": [
-        "p",
-        "Full-Time",
-        "d",
+        "s",
         "e",
+        "p",
+        "d",
         "v",
         "o",
-        "s",
-        "fine-tuning"
+        "c",
+        "u"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 13,
-      "companies": 11,
+      "count": 14,
+      "companies": 13,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 95150,
-      "salary_max_median": 158510,
-      "top_company": "Binance",
+      "salary_min_median": 130000,
+      "salary_max_median": 165000,
+      "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
-        "technical",
-        "customer support",
-        "marketing",
+        "security",
+        "llm",
+        "agents",
         "exec",
-        "medical",
-        "digital nomad",
-        "s"
+        "cloud",
+        "s",
+        "e"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 14,
-      "companies": 7,
+      "count": 9,
+      "companies": 5,
       "vibe_count": 1,
-      "vibe_share": 0.07,
-      "salary_min_median": 100000,
-      "salary_max_median": 310000,
+      "vibe_share": 0.11,
+      "salary_min_median": 70000,
+      "salary_max_median": 87000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
-        "Contract",
         "recruiting",
         "hr",
-        "sourcing",
-        "agents",
-        "cloud",
-        "platform"
+        "sourcing"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 9,
-      "companies": 8,
+      "count": 3,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 99281,
-      "salary_max_median": 153220,
-      "top_company": "Binance",
+      "salary_min_median": 106000,
+      "salary_max_median": 146000,
+      "top_company": "agiloft",
       "top_tags": [
-        "Full-Time",
+        "product",
+        "programming",
         "product manager",
         "exec",
         "sys admin",
         "dev",
         "travel",
-        "finance",
-        "c"
+        "finance"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 17,
-      "companies": 15,
+      "count": 27,
+      "companies": 22,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 202014,
-      "salary_max_median": 330000,
-      "top_company": "M-Files",
+      "salary_min_median": 181000,
+      "salary_max_median": 207675,
+      "top_company": "JumpCloud",
       "top_tags": [
-        "sales",
-        "marketing",
         "Full-Time",
+        "sales",
+        "customer support",
         "s",
+        "marketing",
         "l",
         "e",
-        "dev",
-        "exec"
+        "product"
       ]
     },
     {
       "role": "Marketing",
       "count": 19,
-      "companies": 16,
+      "companies": 18,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 143000,
-      "salary_max_median": 165000,
-      "top_company": "Loadsmart",
+      "salary_min_median": 146000,
+      "salary_max_median": 219000,
+      "top_company": "TELUS Digital",
       "top_tags": [
         "marketing",
         "Full-Time",
         "design",
-        "ios",
-        "sys admin",
+        "technical",
+        "web dev",
+        "speech",
         "finance",
-        "android",
-        "digital nomad"
+        "video"
       ]
     },
     {
       "role": "Unknown",
-      "count": 106,
-      "companies": 71,
+      "count": 115,
+      "companies": 76,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 130000,
-      "salary_max_median": 160000,
-      "top_company": "Binance",
+      "salary_max_median": 170000,
+      "top_company": "Cloudbeds",
       "top_tags": [
         "Full-Time",
         "sales",
-        "marketing",
-        "other",
         "customer support",
-        "finance",
         "exec",
+        "Part-Time",
+        "marketing",
+        "finance",
         "e"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 4,
-      "vibe": 4,
+      "count": 3,
+      "vibe": 3,
       "enabled": true
     },
     "prompt_eng": {
-      "count": 1,
-      "vibe": 1,
+      "count": 2,
+      "vibe": 2,
       "enabled": true
     },
     "builders": {
