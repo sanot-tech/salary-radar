@@ -3,8 +3,8 @@
   "vibe_total": 12,
   "vibe_share": 0.04,
   "by_source": {
-    "remoteok": 100,
     "jobicy": 100,
+    "remoteok": 100,
     "workingnomads": 42,
     "aidevboard": 20,
     "nocodejobs": 14,
@@ -19,8 +19,8 @@
       "companies": 7,
       "vibe_count": 11,
       "vibe_share": 1.0,
-      "salary_min_median": 225000,
-      "salary_max_median": 237250,
+      "salary_min_median": 195500,
+      "salary_max_median": 216500,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "llm",
@@ -35,13 +35,13 @@
     },
     {
       "role": "Engineering",
-      "count": 79,
-      "companies": 45,
+      "count": 63,
+      "companies": 47,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 180000,
-      "salary_max_median": 247500,
-      "top_company": "Reliable Robotics Corporation",
+      "salary_min_median": 140000,
+      "salary_max_median": 179400,
+      "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
         "programming",
@@ -55,32 +55,32 @@
     },
     {
       "role": "QA / Testing",
-      "count": 8,
-      "companies": 5,
+      "count": 7,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 157500,
-      "salary_max_median": 190000,
+      "salary_min_median": 130000,
+      "salary_max_median": 150000,
       "top_company": "TELUS Digital",
       "top_tags": [
         "a",
         "r",
         "n",
         "c",
-        "programming",
         "p",
         "i",
-        "g"
+        "g",
+        "s"
       ]
     },
     {
       "role": "Data",
-      "count": 8,
-      "companies": 6,
+      "count": 10,
+      "companies": 8,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 159166,
-      "salary_max_median": 199166,
+      "salary_min_median": 115250,
+      "salary_max_median": 158000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
@@ -88,9 +88,9 @@
         "d",
         "t",
         "i",
+        "Full-Time",
         "n",
-        "g",
-        "p"
+        "g"
       ]
     },
     {
@@ -121,35 +121,35 @@
       "vibe_share": 0.0,
       "salary_min_median": 40000,
       "salary_max_median": 55000,
-      "top_company": "Veeva Systems",
+      "top_company": "Valdera",
       "top_tags": [
-        "Full-Time",
         "customer support",
+        "Full-Time",
+        "support",
+        "customer success",
         "azure",
         "cisco",
         "security",
-        "video",
-        "documentation",
-        "hardware"
+        "video"
       ]
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
+      "count": 5,
       "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 222800,
-      "salary_max_median": 265000,
-      "top_company": "Headway.co",
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "lemon.io",
       "top_tags": [
         "s",
         "e",
         "p",
-        "Full-Time",
         "d",
         "v",
         "o",
+        "Full-Time",
         "c"
       ]
     },
@@ -160,14 +160,14 @@
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 179600,
-      "salary_max_median": 225924,
+      "salary_max_median": 247848,
       "top_company": "Moloco",
       "top_tags": [
         "security",
         "agents",
-        "Full-Time",
         "cloud",
         "llm",
+        "Full-Time",
         "data-pipeline",
         "s",
         "e"
@@ -175,81 +175,81 @@
     },
     {
       "role": "Design (UI/UX)",
-      "count": 12,
+      "count": 11,
       "companies": 7,
       "vibe_count": 1,
-      "vibe_share": 0.08,
-      "salary_min_median": 164500,
-      "salary_max_median": 227500,
+      "vibe_share": 0.09,
+      "salary_min_median": 70000,
+      "salary_max_median": 90000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
-        "programming",
-        "design",
         "Contract",
         "recruiting",
         "hr",
-        "sourcing"
+        "sourcing",
+        "programming",
+        "design"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 7,
-      "companies": 5,
+      "count": 14,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 189000,
-      "salary_max_median": 213250,
-      "top_company": "Headway.co",
+      "salary_min_median": 150000,
+      "salary_max_median": 204500,
+      "top_company": "NerdWallet",
       "top_tags": [
-        "payments",
         "Full-Time",
+        "payments",
         "fine-tuning",
         "agents",
         "llm",
-        "product",
-        "programming",
-        "computer-vision"
+        "Contract",
+        "computer-vision",
+        "security"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 26,
-      "companies": 23,
+      "count": 40,
+      "companies": 30,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 146260,
-      "salary_max_median": 185837,
-      "top_company": "Adobe",
+      "salary_min_median": 108500,
+      "salary_max_median": 140000,
+      "top_company": "Zscaler",
       "top_tags": [
         "Full-Time",
         "sales",
-        "customer support",
         "o",
         "e",
         "s",
-        "programming",
-        "h"
+        "customer support",
+        "h",
+        "n"
       ]
     },
     {
       "role": "Marketing",
-      "count": 25,
-      "companies": 17,
+      "count": 17,
+      "companies": 15,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 30000,
-      "salary_max_median": 45000,
-      "top_company": "EverAI",
+      "salary_min_median": 130000,
+      "salary_max_median": 131000,
+      "top_company": "TELUS Digital",
       "top_tags": [
         "marketing",
         "Full-Time",
-        "Contract",
-        "design",
-        "technical",
-        "web dev",
-        "speech",
-        "finance"
+        "distributed-systems",
+        "search",
+        "llm",
+        "data-pipeline",
+        "machine-learning",
+        "e"
       ]
     },
     {
@@ -258,32 +258,32 @@
       "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 212000,
-      "salary_max_median": 265000,
-      "top_company": "J.S. Held LLC",
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "Tekmetric",
       "top_tags": [
-        "exec",
-        "Full-Time"
+        "Full-Time",
+        "exec"
       ]
     },
     {
       "role": "Unknown",
-      "count": 86,
-      "companies": 60,
+      "count": 91,
+      "companies": 65,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 130000,
+      "salary_min_median": 138745,
       "salary_max_median": 165000,
-      "top_company": "Headway.co",
+      "top_company": "Halter",
       "top_tags": [
         "Full-Time",
         "sales",
-        "customer support",
-        "exec",
+        "e",
         "i",
-        "finance",
-        "marketing",
-        "n"
+        "o",
+        "n",
+        "customer support",
+        "exec"
       ]
     }
   ],
