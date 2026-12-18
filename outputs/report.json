@@ -1,46 +1,46 @@
 {
-  "total": 295,
-  "vibe_total": 12,
+  "total": 296,
+  "vibe_total": 11,
   "vibe_share": 0.04,
   "by_source": {
-    "jobicy": 100,
     "remoteok": 100,
+    "jobicy": 100,
     "workingnomads": 42,
     "aidevboard": 20,
     "nocodejobs": 14,
-    "remotive": 12,
+    "remotive": 13,
     "arcdev": 4,
     "himalayas": 3
   },
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 11,
+      "count": 10,
       "companies": 7,
-      "vibe_count": 11,
+      "vibe_count": 10,
       "vibe_share": 1.0,
-      "salary_min_median": 195500,
-      "salary_max_median": 216500,
+      "salary_min_median": 70000,
+      "salary_max_median": 130000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "llm",
-        "mlops",
-        "distributed-systems",
-        "agents",
-        "cloud",
-        "fine-tuning",
-        "pytorch",
-        "generative-ai"
+        "programming",
+        "product",
+        "coordinator",
+        "exec",
+        "ops",
+        "sales",
+        "medical"
       ]
     },
     {
       "role": "Engineering",
-      "count": 63,
-      "companies": 47,
+      "count": 60,
+      "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 140000,
-      "salary_max_median": 179400,
+      "salary_max_median": 175000,
       "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
@@ -55,32 +55,32 @@
     },
     {
       "role": "QA / Testing",
-      "count": 7,
-      "companies": 4,
+      "count": 8,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 130000,
-      "salary_max_median": 150000,
+      "salary_min_median": 134000,
+      "salary_max_median": 162500,
       "top_company": "TELUS Digital",
       "top_tags": [
         "a",
         "r",
         "n",
         "c",
+        "programming",
         "p",
         "i",
-        "g",
-        "s"
+        "g"
       ]
     },
     {
       "role": "Data",
-      "count": 10,
-      "companies": 8,
+      "count": 9,
+      "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 115250,
-      "salary_max_median": 158000,
+      "salary_min_median": 133750,
+      "salary_max_median": 177500,
       "top_company": "Proxify",
       "top_tags": [
         "a",
@@ -88,59 +88,59 @@
         "d",
         "t",
         "i",
-        "Full-Time",
-        "n",
-        "g"
+        "payments",
+        "data-science",
+        "n"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 3,
-      "companies": 1,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "Peroptyx",
-      "top_tags": [
-        "a",
-        "n",
-        "e",
-        "d",
-        "t",
-        "j",
-        "p",
-        "s"
-      ]
-    },
-    {
-      "role": "Support",
-      "count": 8,
-      "companies": 8,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": 40000,
-      "salary_max_median": 55000,
-      "top_company": "Valdera",
-      "top_tags": [
-        "customer support",
-        "Full-Time",
-        "support",
-        "customer success",
-        "azure",
-        "cisco",
-        "security",
-        "video"
-      ]
-    },
-    {
-      "role": "Sysadmin / DevOps",
       "count": 5,
       "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
+      "salary_min_median": 110500,
+      "salary_max_median": 149500,
+      "top_company": "Peroptyx",
+      "top_tags": [
+        "a",
+        "n",
+        "Full-Time",
+        "e",
+        "d",
+        "t",
+        "j",
+        "p"
+      ]
+    },
+    {
+      "role": "Support",
+      "count": 15,
+      "companies": 12,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": 85000,
+      "salary_max_median": 105000,
+      "top_company": "Unisys",
+      "top_tags": [
+        "Full-Time",
+        "customer support",
+        "programming",
+        "azure",
+        "cisco",
+        "security",
+        "video",
+        "documentation"
+      ]
+    },
+    {
+      "role": "Sysadmin / DevOps",
+      "count": 7,
+      "companies": 5,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": 152131,
+      "salary_max_median": 155000,
       "top_company": "lemon.io",
       "top_tags": [
         "s",
@@ -150,24 +150,24 @@
         "v",
         "o",
         "Full-Time",
-        "c"
+        "Contract"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 13,
-      "companies": 11,
+      "count": 20,
+      "companies": 17,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 179600,
-      "salary_max_median": 247848,
-      "top_company": "Moloco",
+      "salary_min_median": 159800,
+      "salary_max_median": 195450,
+      "top_company": "Qualia",
       "top_tags": [
+        "Full-Time",
         "security",
         "agents",
-        "cloud",
         "llm",
-        "Full-Time",
+        "cloud",
         "data-pipeline",
         "s",
         "e"
@@ -175,122 +175,114 @@
     },
     {
       "role": "Design (UI/UX)",
-      "count": 11,
-      "companies": 7,
+      "count": 10,
+      "companies": 6,
       "vibe_count": 1,
-      "vibe_share": 0.09,
-      "salary_min_median": 70000,
-      "salary_max_median": 90000,
+      "vibe_share": 0.1,
+      "salary_min_median": 50000,
+      "salary_max_median": 65000,
       "top_company": "NoCodeJobs",
       "top_tags": [
+        "design",
+        "programming",
         "Full-Time",
-        "Contract",
         "recruiting",
         "hr",
-        "sourcing",
-        "programming",
-        "design"
+        "sourcing"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 14,
-      "companies": 12,
+      "count": 4,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 150000,
-      "salary_max_median": 204500,
-      "top_company": "NerdWallet",
+      "salary_min_median": 155000,
+      "salary_max_median": 170000,
+      "top_company": "agiloft",
       "top_tags": [
         "Full-Time",
-        "payments",
-        "fine-tuning",
-        "agents",
-        "llm",
-        "Contract",
-        "computer-vision",
-        "security"
+        "product"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 40,
-      "companies": 30,
+      "count": 37,
+      "companies": 29,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 108500,
-      "salary_max_median": 140000,
-      "top_company": "Zscaler",
+      "salary_min_median": 164220,
+      "salary_max_median": 207675,
+      "top_company": "Thomson Reuters",
       "top_tags": [
         "Full-Time",
         "sales",
+        "programming",
+        "customer support",
         "o",
         "e",
         "s",
-        "customer support",
-        "h",
-        "n"
+        "h"
       ]
     },
     {
       "role": "Marketing",
-      "count": 17,
-      "companies": 15,
+      "count": 13,
+      "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 130000,
-      "salary_max_median": 131000,
-      "top_company": "TELUS Digital",
+      "salary_min_median": 134000,
+      "salary_max_median": 170000,
+      "top_company": "Salsify",
       "top_tags": [
         "marketing",
         "Full-Time",
-        "distributed-systems",
-        "search",
-        "llm",
-        "data-pipeline",
-        "machine-learning",
-        "e"
+        "customer support",
+        "android",
+        "ios",
+        "social media",
+        "teaching",
+        "AI/ML"
       ]
     },
     {
       "role": "HR",
-      "count": 2,
-      "companies": 2,
+      "count": 1,
+      "companies": 1,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
       "salary_max_median": null,
-      "top_company": "Tekmetric",
+      "top_company": "J.S. Held LLC",
       "top_tags": [
-        "Full-Time",
         "exec"
       ]
     },
     {
       "role": "Unknown",
-      "count": 91,
-      "companies": 65,
+      "count": 97,
+      "companies": 67,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 138745,
-      "salary_max_median": 165000,
-      "top_company": "Halter",
+      "salary_min_median": 126200,
+      "salary_max_median": 173600,
+      "top_company": "GitLab",
       "top_tags": [
         "Full-Time",
         "sales",
+        "programming",
+        "customer support",
         "e",
         "i",
         "o",
-        "n",
-        "customer support",
-        "exec"
+        "n"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 7,
-      "vibe": 7,
+      "count": 6,
+      "vibe": 6,
       "enabled": true
     },
     "prompt_eng": {
