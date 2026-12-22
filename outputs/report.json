@@ -1,11 +1,11 @@
 {
-  "total": 290,
-  "vibe_total": 10,
-  "vibe_share": 0.03,
+  "total": 291,
+  "vibe_total": 7,
+  "vibe_share": 0.02,
   "by_source": {
     "jobicy": 100,
     "remoteok": 99,
-    "workingnomads": 37,
+    "workingnomads": 38,
     "aidevboard": 20,
     "nocodejobs": 14,
     "remotive": 13,
@@ -15,16 +15,14 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 9,
-      "companies": 6,
-      "vibe_count": 9,
+      "count": 6,
+      "companies": 3,
+      "vibe_count": 6,
       "vibe_share": 1.0,
-      "salary_min_median": 70000,
-      "salary_max_median": 130000,
+      "salary_min_median": 65000,
+      "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
-        "programming",
         "ai agents",
         "n8n",
         "bubble",
@@ -35,68 +33,68 @@
     },
     {
       "role": "Engineering",
-      "count": 79,
-      "companies": 50,
+      "count": 74,
+      "companies": 47,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 128350,
-      "salary_max_median": 179100,
-      "top_company": "EverAI",
+      "salary_min_median": 181000,
+      "salary_max_median": 250000,
+      "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
         "programming",
         "a",
         "e",
+        "llm",
         "r",
         "t",
-        "s",
-        "cloud"
+        "s"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 8,
-      "companies": 3,
+      "count": 4,
+      "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 21,
-      "salary_max_median": 21,
-      "top_company": "Welo Global",
+      "salary_min_median": 54464,
+      "salary_max_median": 65364,
+      "top_company": "Thomson Reuters",
       "top_tags": [
-        "Contract",
+        "product",
         "Full-Time",
+        "Contract",
         "p",
         "l",
         "a",
         "y",
-        "w",
-        "r"
+        "w"
       ]
     },
     {
       "role": "Data",
-      "count": 11,
-      "companies": 9,
+      "count": 10,
+      "companies": 8,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 142100,
-      "salary_max_median": 193200,
+      "salary_min_median": 137100,
+      "salary_max_median": 173200,
       "top_company": "Proxify",
       "top_tags": [
         "a",
-        "deep-learning",
-        "data-science",
-        "i",
         "e",
-        "cloud",
-        "llm",
-        "payments"
+        "d",
+        "t",
+        "i",
+        "healthcare",
+        "payments",
+        "llm"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 3,
-      "companies": 1,
+      "count": 5,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -105,43 +103,43 @@
       "top_tags": [
         "a",
         "n",
+        "Full-Time",
         "e",
         "d",
         "t",
         "j",
-        "p",
-        "s"
+        "p"
       ]
     },
     {
       "role": "Support",
-      "count": 7,
-      "companies": 7,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 40000,
-      "salary_max_median": 55000,
+      "salary_min_median": 52500,
+      "salary_max_median": 62500,
       "top_company": "Cloudbeds",
       "top_tags": [
-        "programming",
         "Full-Time",
         "technical",
         "customer support",
         "dev",
         "exec",
         "ops",
-        "engineer"
+        "engineer",
+        "digital nomad"
       ]
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
+      "count": 8,
       "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 196000,
-      "salary_max_median": 321250,
-      "top_company": "lemon.io",
+      "salary_min_median": 200000,
+      "salary_max_median": 337500,
+      "top_company": "CrowdStrike",
       "top_tags": [
         "s",
         "e",
@@ -155,125 +153,143 @@
     },
     {
       "role": "Cybersecurity",
-      "count": 17,
+      "count": 16,
       "companies": 13,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 148000,
-      "salary_max_median": 204000,
+      "salary_min_median": 152000,
+      "salary_max_median": 209000,
       "top_company": "Flatiron Health",
       "top_tags": [
-        "Full-Time",
         "security",
+        "alignment",
         "agents",
         "cloud",
-        "alignment",
+        "Full-Time",
         "llm",
         "healthcare",
-        "s"
+        "devops"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 15,
-      "companies": 9,
+      "count": 19,
+      "companies": 13,
       "vibe_count": 1,
-      "vibe_share": 0.07,
-      "salary_min_median": 112500,
-      "salary_max_median": 142500,
+      "vibe_share": 0.05,
+      "salary_min_median": 155000,
+      "salary_max_median": 175000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
+        "Contract",
+        "exec",
+        "design",
         "product",
         "other",
         "sys admin",
-        "consulting",
-        "recruiter",
-        "customer support",
-        "dev"
+        "consulting"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 9,
+      "count": 8,
       "companies": 8,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 145000,
-      "salary_max_median": 187500,
-      "top_company": "CookUnity",
+      "salary_min_median": 135000,
+      "salary_max_median": 150000,
+      "top_company": "Hi Rasmus",
       "top_tags": [
-        "Full-Time",
         "product",
+        "Full-Time",
         "programming",
-        "exec",
-        "Contract"
+        "exec"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 18,
-      "companies": 15,
+      "count": 34,
+      "companies": 23,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 57000,
-      "salary_max_median": 62000,
-      "top_company": "NVIDIA",
+      "salary_min_median": 142500,
+      "salary_max_median": 160000,
+      "top_company": "Halter",
       "top_tags": [
         "Full-Time",
+        "product",
         "sales",
         "o",
         "e",
         "s",
-        "product",
         "h",
         "n"
       ]
     },
     {
       "role": "Marketing",
-      "count": 5,
-      "companies": 4,
+      "count": 2,
+      "companies": 2,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 140000,
-      "salary_max_median": 190000,
-      "top_company": "hims &#038; hers",
+      "salary_min_median": 195000,
+      "salary_max_median": 275000,
+      "top_company": "garden3d",
       "top_tags": [
-        "Full-Time",
         "senior",
         "marketing",
         "design",
         "full time",
         "content writing",
-        "Contract"
+        "Full-Time"
+      ]
+    },
+    {
+      "role": "HR",
+      "count": 2,
+      "companies": 2,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "Act",
+      "top_tags": [
+        "hr",
+        "exec",
+        "sys admin",
+        "customer support",
+        "payroll",
+        "mobile",
+        "ops",
+        "Full-Time"
       ]
     },
     {
       "role": "Unknown",
-      "count": 102,
-      "companies": 71,
+      "count": 98,
+      "companies": 66,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 145000,
-      "salary_max_median": 178250,
+      "salary_min_median": 121285,
+      "salary_max_median": 160000,
       "top_company": "ClickHouse",
       "top_tags": [
         "Full-Time",
         "sales",
         "programming",
+        "product",
         "customer support",
         "e",
         "i",
-        "product",
-        "o"
+        "Contract"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 6,
-      "vibe": 6,
+      "count": 3,
+      "vibe": 3,
       "enabled": true
     },
     "prompt_eng": {
