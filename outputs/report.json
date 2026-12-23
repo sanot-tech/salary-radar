@@ -1,28 +1,30 @@
 {
-  "total": 291,
-  "vibe_total": 7,
-  "vibe_share": 0.02,
+  "total": 290,
+  "vibe_total": 11,
+  "vibe_share": 0.04,
   "by_source": {
+    "remoteok": 100,
     "jobicy": 100,
-    "remoteok": 99,
-    "workingnomads": 38,
+    "workingnomads": 37,
     "aidevboard": 20,
     "nocodejobs": 14,
-    "remotive": 13,
+    "remotive": 12,
     "arcdev": 4,
     "himalayas": 3
   },
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 6,
-      "companies": 3,
-      "vibe_count": 6,
+      "count": 10,
+      "companies": 7,
+      "vibe_count": 10,
       "vibe_share": 1.0,
-      "salary_min_median": 65000,
-      "salary_max_median": 94500,
+      "salary_min_median": 194000,
+      "salary_max_median": 204500,
       "top_company": "NoCodeJobs",
       "top_tags": [
+        "Full-Time",
+        "agents",
         "ai agents",
         "n8n",
         "bubble",
@@ -33,19 +35,19 @@
     },
     {
       "role": "Engineering",
-      "count": 74,
-      "companies": 47,
+      "count": 68,
+      "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 181000,
-      "salary_max_median": 250000,
+      "salary_min_median": 156500,
+      "salary_max_median": 205000,
       "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
         "programming",
         "a",
         "e",
-        "llm",
+        "devops",
         "r",
         "t",
         "s"
@@ -53,48 +55,48 @@
     },
     {
       "role": "QA / Testing",
-      "count": 4,
-      "companies": 4,
+      "count": 7,
+      "companies": 7,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 54464,
-      "salary_max_median": 65364,
-      "top_company": "Thomson Reuters",
+      "salary_min_median": 110000,
+      "salary_max_median": 147500,
+      "top_company": "Reveleer",
       "top_tags": [
         "product",
         "Full-Time",
-        "Contract",
+        "programming",
+        "Part-Time",
         "p",
         "l",
         "a",
-        "y",
-        "w"
+        "y"
       ]
     },
     {
       "role": "Data",
-      "count": 10,
-      "companies": 8,
+      "count": 12,
+      "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 137100,
-      "salary_max_median": 173200,
+      "salary_min_median": 123300,
+      "salary_max_median": 155000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
         "e",
+        "Full-Time",
         "d",
         "t",
         "i",
-        "healthcare",
-        "payments",
-        "llm"
+        "n",
+        "g"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 5,
-      "companies": 3,
+      "count": 3,
+      "companies": 1,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -103,23 +105,23 @@
       "top_tags": [
         "a",
         "n",
-        "Full-Time",
         "e",
         "d",
         "t",
         "j",
-        "p"
+        "p",
+        "s"
       ]
     },
     {
       "role": "Support",
-      "count": 5,
-      "companies": 5,
+      "count": 7,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 52500,
-      "salary_max_median": 62500,
-      "top_company": "Cloudbeds",
+      "salary_min_median": 53500,
+      "salary_max_median": 76000,
+      "top_company": "Chainguard",
       "top_tags": [
         "Full-Time",
         "technical",
@@ -137,8 +139,8 @@
       "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 200000,
-      "salary_max_median": 337500,
+      "salary_min_median": 18400,
+      "salary_max_median": 218500,
       "top_company": "CrowdStrike",
       "top_tags": [
         "s",
@@ -148,74 +150,73 @@
         "v",
         "o",
         "programming",
-        "Full-Time"
-      ]
-    },
-    {
-      "role": "Cybersecurity",
-      "count": 16,
-      "companies": 13,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": 152000,
-      "salary_max_median": 209000,
-      "top_company": "Flatiron Health",
-      "top_tags": [
-        "security",
-        "alignment",
-        "agents",
-        "cloud",
-        "Full-Time",
-        "llm",
-        "healthcare",
         "devops"
       ]
     },
     {
+      "role": "Cybersecurity",
+      "count": 20,
+      "companies": 16,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": 134500,
+      "salary_max_median": 169500,
+      "top_company": "Flatiron Health",
+      "top_tags": [
+        "security",
+        "cloud",
+        "agents",
+        "devops",
+        "Full-Time",
+        "llm",
+        "alignment",
+        "healthcare"
+      ]
+    },
+    {
       "role": "Design (UI/UX)",
-      "count": 19,
-      "companies": 13,
+      "count": 18,
+      "companies": 12,
       "vibe_count": 1,
-      "vibe_share": 0.05,
-      "salary_min_median": 155000,
-      "salary_max_median": 175000,
+      "vibe_share": 0.06,
+      "salary_min_median": 165000,
+      "salary_max_median": 185000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "Full-Time",
-        "Contract",
         "exec",
         "design",
-        "product",
-        "other",
-        "sys admin",
-        "consulting"
+        "consulting",
+        "customer support",
+        "senior",
+        "recruiter",
+        "digital nomad"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 8,
-      "companies": 8,
+      "count": 12,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 135000,
-      "salary_max_median": 150000,
-      "top_company": "Hi Rasmus",
+      "salary_min_median": 141600,
+      "salary_max_median": 177000,
+      "top_company": "CrowdStrike",
       "top_tags": [
         "product",
         "Full-Time",
-        "programming",
-        "exec"
+        "programming"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 34,
-      "companies": 23,
+      "count": 26,
+      "companies": 20,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 142500,
-      "salary_max_median": 160000,
-      "top_company": "Halter",
+      "salary_min_median": 115000,
+      "salary_max_median": 155000,
+      "top_company": "Tekion",
       "top_tags": [
         "Full-Time",
         "product",
@@ -223,26 +224,22 @@
         "o",
         "e",
         "s",
-        "h",
-        "n"
+        "design",
+        "marketing"
       ]
     },
     {
       "role": "Marketing",
-      "count": 2,
-      "companies": 2,
+      "count": 6,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 195000,
-      "salary_max_median": 275000,
-      "top_company": "garden3d",
+      "salary_min_median": 145000,
+      "salary_max_median": 189850,
+      "top_company": "Instacart",
       "top_tags": [
-        "senior",
-        "marketing",
-        "design",
-        "full time",
-        "content writing",
-        "Full-Time"
+        "Full-Time",
+        "finance"
       ]
     },
     {
@@ -267,29 +264,29 @@
     },
     {
       "role": "Unknown",
-      "count": 98,
-      "companies": 66,
+      "count": 91,
+      "companies": 55,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 121285,
-      "salary_max_median": 160000,
-      "top_company": "ClickHouse",
+      "salary_min_median": 114000,
+      "salary_max_median": 150000,
+      "top_company": "SmithRx",
       "top_tags": [
         "Full-Time",
         "sales",
-        "programming",
         "product",
-        "customer support",
+        "finance",
+        "programming",
         "e",
         "i",
-        "Contract"
+        "n"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 3,
-      "vibe": 3,
+      "count": 7,
+      "vibe": 7,
       "enabled": true
     },
     "prompt_eng": {
