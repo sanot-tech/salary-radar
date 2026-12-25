@@ -1,7 +1,7 @@
 {
   "total": 290,
-  "vibe_total": 9,
-  "vibe_share": 0.03,
+  "vibe_total": 7,
+  "vibe_share": 0.02,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
@@ -15,15 +15,14 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 8,
-      "companies": 5,
-      "vibe_count": 8,
+      "count": 6,
+      "companies": 3,
+      "vibe_count": 6,
       "vibe_share": 1.0,
-      "salary_min_median": 70000,
-      "salary_max_median": 99000,
+      "salary_min_median": 65000,
+      "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
         "ai agents",
         "n8n",
         "bubble",
@@ -34,52 +33,52 @@
     },
     {
       "role": "Engineering",
-      "count": 72,
-      "companies": 45,
+      "count": 68,
+      "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 165000,
+      "salary_min_median": 157100,
       "salary_max_median": 225000,
-      "top_company": "Reddit",
+      "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
         "programming",
         "a",
         "e",
-        "devops",
         "r",
         "t",
-        "s"
+        "s",
+        "devops"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 4,
+      "count": 5,
       "companies": 4,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 110000,
       "salary_max_median": 147500,
-      "top_company": "Reveleer",
+      "top_company": "Welo Global",
       "top_tags": [
+        "Contract",
         "product",
         "programming",
         "p",
         "l",
         "a",
         "y",
-        "w",
-        "r"
+        "w"
       ]
     },
     {
       "role": "Data",
-      "count": 13,
-      "companies": 10,
+      "count": 15,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 135000,
-      "salary_max_median": 155500,
+      "salary_min_median": 140000,
+      "salary_max_median": 168000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
@@ -94,42 +93,42 @@
     },
     {
       "role": "Business Analyst",
-      "count": 3,
-      "companies": 1,
+      "count": 7,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
+      "salary_min_median": 3800,
+      "salary_max_median": 4300,
       "top_company": "Peroptyx",
       "top_tags": [
         "a",
         "n",
+        "Full-Time",
+        "Contract",
         "e",
         "d",
         "t",
-        "j",
-        "p",
-        "s"
+        "j"
       ]
     },
     {
       "role": "Support",
-      "count": 4,
-      "companies": 4,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 60000,
-      "salary_max_median": 85000,
-      "top_company": "Unio Digital",
+      "salary_min_median": 40000,
+      "salary_max_median": 55000,
+      "top_company": "PetVet Care Centers",
       "top_tags": [
-        "Full-Time",
-        "azure",
-        "cisco",
-        "security",
-        "video",
-        "documentation",
-        "hardware",
-        "helpdesk"
+        "hr",
+        "sys admin",
+        "infosec",
+        "education",
+        "technical",
+        "customer support",
+        "dev",
+        "microsoft"
       ]
     },
     {
@@ -138,8 +137,8 @@
       "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 145000,
-      "salary_max_median": 202500,
+      "salary_min_median": 172500,
+      "salary_max_median": 279500,
       "top_company": "lemon.io",
       "top_tags": [
         "s",
@@ -148,44 +147,44 @@
         "d",
         "v",
         "o",
-        "devops",
-        "programming"
+        "Full-Time",
+        "devops"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 18,
-      "companies": 16,
+      "count": 16,
+      "companies": 14,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 120000,
-      "salary_max_median": 145000,
+      "salary_min_median": 95000,
+      "salary_max_median": 120000,
       "top_company": "EVERSANA",
       "top_tags": [
-        "Full-Time",
         "devops",
+        "exec",
+        "customer support",
         "s",
         "e",
         "c",
         "u",
-        "r",
-        "i"
+        "r"
       ]
     },
     {
       "role": "Design (UI/UX)",
-      "count": 16,
-      "companies": 12,
+      "count": 19,
+      "companies": 9,
       "vibe_count": 1,
-      "vibe_share": 0.06,
-      "salary_min_median": 125520,
-      "salary_max_median": 168715,
-      "top_company": "NoCodeJobs",
+      "vibe_share": 0.05,
+      "salary_min_median": 45000,
+      "salary_max_median": 67500,
+      "top_company": "BJAK",
       "top_tags": [
         "Full-Time",
-        "design",
-        "exec",
+        "product",
         "programming",
+        "design",
         "amazon",
         "embedded",
         "consulting",
@@ -194,99 +193,79 @@
     },
     {
       "role": "Product / PM",
-      "count": 13,
-      "companies": 11,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 132500,
-      "salary_max_median": 155000,
-      "top_company": "Kontakt.io",
+      "salary_min_median": 130000,
+      "salary_max_median": 160000,
+      "top_company": "NVIDIA",
       "top_tags": [
-        "Full-Time",
         "product",
-        "exec",
-        "programming"
+        "exec"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 20,
-      "companies": 18,
+      "count": 24,
+      "companies": 20,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 162500,
-      "salary_max_median": 225000,
-      "top_company": "NVIDIA",
+      "salary_min_median": 178000,
+      "salary_max_median": 208400,
+      "top_company": "Chainguard",
       "top_tags": [
         "Full-Time",
-        "sales",
-        "product",
         "o",
         "e",
         "s",
-        "design",
-        "marketing"
+        "sales",
+        "h",
+        "n",
+        "l"
       ]
     },
     {
       "role": "Marketing",
-      "count": 7,
-      "companies": 5,
+      "count": 9,
+      "companies": 9,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 98500,
-      "salary_max_median": 126500,
-      "top_company": "WIN Home Inspection",
+      "salary_min_median": 130000,
+      "salary_max_median": 145000,
+      "top_company": "Hard Rock Digital",
       "top_tags": [
-        "Full-Time",
         "marketing",
-        "finance"
-      ]
-    },
-    {
-      "role": "HR",
-      "count": 1,
-      "companies": 1,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "Act",
-      "top_tags": [
-        "hr",
-        "exec",
-        "sys admin",
-        "customer support",
-        "payroll",
-        "mobile",
-        "ops"
+        "Full-Time",
+        "finance",
+        "Contract"
       ]
     },
     {
       "role": "Unknown",
       "count": 103,
-      "companies": 65,
+      "companies": 77,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 145000,
-      "salary_max_median": 175000,
-      "top_company": "Legion Health",
+      "salary_min_median": 126000,
+      "salary_max_median": 167000,
+      "top_company": "Anthropic",
       "top_tags": [
         "Full-Time",
-        "programming",
         "sales",
-        "product",
+        "other",
+        "customer support",
+        "programming",
+        "devops",
         "e",
-        "i",
-        "n",
-        "devops"
+        "i"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 5,
-      "vibe": 5,
+      "count": 3,
+      "vibe": 3,
       "enabled": true
     },
     "prompt_eng": {
