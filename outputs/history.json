@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-09-26",
-    "total": 411,
-    "vibe_total": 8
-  },
-  {
     "date": "2026-09-27",
     "total": 409,
     "vibe_total": 11
@@ -447,6 +442,11 @@
   {
     "date": "2026-12-25",
     "total": 290,
+    "vibe_total": 7
+  },
+  {
+    "date": "2026-12-26",
+    "total": 288,
     "vibe_total": 7
   }
 ]
