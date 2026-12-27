@@ -1,11 +1,11 @@
 {
-  "total": 288,
-  "vibe_total": 7,
-  "vibe_share": 0.02,
+  "total": 287,
+  "vibe_total": 8,
+  "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 36,
+    "workingnomads": 35,
     "aidevboard": 20,
     "nocodejobs": 14,
     "remotive": 11,
@@ -15,14 +15,15 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 6,
-      "companies": 3,
-      "vibe_count": 6,
+      "count": 7,
+      "companies": 4,
+      "vibe_count": 7,
       "vibe_share": 1.0,
       "salary_min_median": 65000,
       "salary_max_median": 94500,
       "top_company": "NoCodeJobs",
       "top_tags": [
+        "devops",
         "ai agents",
         "n8n",
         "bubble",
@@ -33,11 +34,11 @@
     },
     {
       "role": "Engineering",
-      "count": 66,
-      "companies": 40,
+      "count": 67,
+      "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 167500,
+      "salary_min_median": 165000,
       "salary_max_median": 225000,
       "top_company": "Proxify",
       "top_tags": [
@@ -48,33 +49,33 @@
         "r",
         "t",
         "s",
-        "devops"
+        "c"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 10,
-      "companies": 4,
+      "count": 1,
+      "companies": 1,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 48,
-      "salary_max_median": 57,
-      "top_company": "Welo Global",
+      "salary_min_median": null,
+      "salary_max_median": null,
+      "top_company": "Proxify",
       "top_tags": [
-        "Contract",
-        "Full-Time",
-        "product",
         "p",
         "l",
         "a",
         "y",
-        "w"
+        "w",
+        "r",
+        "i",
+        "g"
       ]
     },
     {
       "role": "Data",
-      "count": 13,
-      "companies": 10,
+      "count": 15,
+      "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 120000,
@@ -84,17 +85,17 @@
         "a",
         "agents",
         "data-science",
+        "Full-Time",
         "data-pipeline",
         "d",
         "t",
-        "e",
-        "payments"
+        "e"
       ]
     },
     {
       "role": "Business Analyst",
-      "count": 3,
-      "companies": 1,
+      "count": 5,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -103,12 +104,12 @@
       "top_tags": [
         "a",
         "n",
+        "Full-Time",
         "e",
         "d",
         "t",
         "j",
-        "p",
-        "s"
+        "p"
       ]
     },
     {
@@ -117,8 +118,8 @@
       "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 75000,
-      "salary_max_median": 100000,
+      "salary_min_median": 20013,
+      "salary_max_median": 27516,
       "top_company": "PetVet Care Centers",
       "top_tags": [
         "Full-Time",
@@ -133,12 +134,12 @@
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 6,
-      "companies": 4,
+      "count": 7,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 190000,
-      "salary_max_median": 260000,
+      "salary_min_median": 170000,
+      "salary_max_median": 305000,
       "top_company": "lemon.io",
       "top_tags": [
         "s",
@@ -147,23 +148,23 @@
         "d",
         "v",
         "o",
-        "devops",
-        "autonomous-vehicles"
+        "Full-Time",
+        "pytorch"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 18,
-      "companies": 14,
+      "count": 22,
+      "companies": 19,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 122570,
       "salary_max_median": 165000,
-      "top_company": "GitLab",
+      "top_company": "CrowdStrike",
       "top_tags": [
         "devops",
-        "exec",
         "Full-Time",
+        "exec",
         "s",
         "e",
         "c",
@@ -173,88 +174,87 @@
     },
     {
       "role": "Design (UI/UX)",
-      "count": 15,
-      "companies": 10,
+      "count": 11,
+      "companies": 7,
       "vibe_count": 1,
-      "vibe_share": 0.07,
-      "salary_min_median": 90000,
-      "salary_max_median": 131000,
+      "vibe_share": 0.09,
+      "salary_min_median": 50000,
+      "salary_max_median": 70000,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
         "product",
         "programming",
         "design",
         "amazon",
         "embedded",
         "consulting",
-        "customer support"
+        "customer support",
+        "microsoft"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 7,
-      "companies": 7,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": 137040,
-      "salary_max_median": 171300,
-      "top_company": "NVIDIA",
-      "top_tags": [
-        "product",
-        "Full-Time",
-        "exec",
-        "Contract"
-      ]
-    },
-    {
-      "role": "Sales / SDR",
-      "count": 22,
-      "companies": 18,
-      "vibe_count": 0,
-      "vibe_share": 0.0,
-      "salary_min_median": 76708,
-      "salary_max_median": 122948,
-      "top_company": "Samsara",
-      "top_tags": [
-        "Full-Time",
-        "o",
-        "e",
-        "s",
-        "sales",
-        "h",
-        "n",
-        "l"
-      ]
-    },
-    {
-      "role": "Marketing",
       "count": 6,
       "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 165000,
-      "salary_max_median": 125000,
-      "top_company": "Hard Rock Digital",
+      "salary_min_median": 155000,
+      "salary_max_median": 192500,
+      "top_company": "NVIDIA",
+      "top_tags": [
+        "product",
+        "Full-Time",
+        "exec"
+      ]
+    },
+    {
+      "role": "Sales / SDR",
+      "count": 17,
+      "companies": 16,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": 93000,
+      "salary_max_median": 101400,
+      "top_company": "Armada",
+      "top_tags": [
+        "Full-Time",
+        "o",
+        "sales",
+        "e",
+        "s",
+        "programming",
+        "CRM",
+        "google sheets"
+      ]
+    },
+    {
+      "role": "Marketing",
+      "count": 8,
+      "companies": 8,
+      "vibe_count": 0,
+      "vibe_share": 0.0,
+      "salary_min_median": 110000,
+      "salary_max_median": 168000,
+      "top_company": "Ping Identity",
       "top_tags": [
         "marketing",
         "Full-Time",
-        "Contract"
+        "devops"
       ]
     },
     {
       "role": "Unknown",
-      "count": 110,
-      "companies": 69,
+      "count": 115,
+      "companies": 74,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 139200,
-      "salary_max_median": 170000,
-      "top_company": "Halter",
+      "salary_min_median": 115000,
+      "salary_max_median": 160000,
+      "top_company": "GitLab",
       "top_tags": [
         "Full-Time",
-        "sales",
         "devops",
+        "sales",
         "customer support",
         "other",
         "programming",
@@ -265,8 +265,8 @@
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 3,
-      "vibe": 3,
+      "count": 4,
+      "vibe": 4,
       "enabled": true
     },
     "prompt_eng": {
