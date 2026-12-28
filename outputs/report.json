@@ -1,14 +1,14 @@
 {
-  "total": 287,
+  "total": 285,
   "vibe_total": 8,
   "vibe_share": 0.03,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 35,
+    "workingnomads": 34,
     "aidevboard": 20,
     "nocodejobs": 14,
-    "remotive": 11,
+    "remotive": 10,
     "arcdev": 4,
     "himalayas": 3
   },
@@ -34,12 +34,12 @@
     },
     {
       "role": "Engineering",
-      "count": 67,
+      "count": 63,
       "companies": 42,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 165000,
-      "salary_max_median": 225000,
+      "salary_min_median": 164300,
+      "salary_max_median": 240000,
       "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
@@ -49,43 +49,43 @@
         "r",
         "t",
         "s",
-        "c"
+        "cloud"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 1,
-      "companies": 1,
+      "count": 3,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "Proxify",
+      "salary_min_median": 80000,
+      "salary_max_median": 140000,
+      "top_company": "CertiK",
       "top_tags": [
+        "Full-Time",
         "p",
         "l",
         "a",
         "y",
         "w",
         "r",
-        "i",
-        "g"
+        "i"
       ]
     },
     {
       "role": "Data",
       "count": 15,
-      "companies": 12,
+      "companies": 10,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 120000,
-      "salary_max_median": 141000,
+      "salary_min_median": 131750,
+      "salary_max_median": 179000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
+        "Full-Time",
         "agents",
         "data-science",
-        "Full-Time",
         "data-pipeline",
         "d",
         "t",
@@ -94,8 +94,8 @@
     },
     {
       "role": "Business Analyst",
-      "count": 5,
-      "companies": 3,
+      "count": 3,
+      "companies": 1,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": null,
@@ -104,42 +104,42 @@
       "top_tags": [
         "a",
         "n",
-        "Full-Time",
         "e",
         "d",
         "t",
         "j",
-        "p"
+        "p",
+        "s"
       ]
     },
     {
       "role": "Support",
-      "count": 6,
-      "companies": 6,
+      "count": 14,
+      "companies": 11,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 20013,
-      "salary_max_median": 27516,
-      "top_company": "PetVet Care Centers",
+      "salary_min_median": 40000,
+      "salary_max_median": 55000,
+      "top_company": "Kinsta",
       "top_tags": [
         "Full-Time",
+        "Contract",
         "hr",
         "sys admin",
         "infosec",
         "education",
         "technical",
-        "customer support",
-        "dev"
+        "customer support"
       ]
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 7,
-      "companies": 5,
+      "count": 5,
+      "companies": 3,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 170000,
-      "salary_max_median": 305000,
+      "salary_min_median": 190000,
+      "salary_max_median": 260000,
       "top_company": "lemon.io",
       "top_tags": [
         "s",
@@ -148,22 +148,22 @@
         "d",
         "v",
         "o",
-        "Full-Time",
-        "pytorch"
+        "pytorch",
+        "autonomous-vehicles"
       ]
     },
     {
       "role": "Cybersecurity",
-      "count": 22,
-      "companies": 19,
+      "count": 24,
+      "companies": 21,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 122570,
-      "salary_max_median": 165000,
+      "salary_min_median": 85000,
+      "salary_max_median": 110000,
       "top_company": "CrowdStrike",
       "top_tags": [
-        "devops",
         "Full-Time",
+        "devops",
         "exec",
         "s",
         "e",
@@ -174,48 +174,48 @@
     },
     {
       "role": "Design (UI/UX)",
-      "count": 11,
-      "companies": 7,
+      "count": 13,
+      "companies": 8,
       "vibe_count": 1,
-      "vibe_share": 0.09,
+      "vibe_share": 0.08,
       "salary_min_median": 50000,
       "salary_max_median": 70000,
       "top_company": "NoCodeJobs",
       "top_tags": [
+        "Full-Time",
         "product",
         "programming",
         "design",
         "amazon",
         "embedded",
         "consulting",
-        "customer support",
-        "microsoft"
+        "customer support"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 6,
-      "companies": 6,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 155000,
-      "salary_max_median": 192500,
+      "salary_min_median": 125000,
+      "salary_max_median": 145000,
       "top_company": "NVIDIA",
       "top_tags": [
         "product",
-        "Full-Time",
-        "exec"
+        "exec",
+        "Full-Time"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 17,
-      "companies": 16,
+      "count": 18,
+      "companies": 17,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 93000,
-      "salary_max_median": 101400,
-      "top_company": "Armada",
+      "salary_min_median": 182500,
+      "salary_max_median": 200000,
+      "top_company": "Halter",
       "top_tags": [
         "Full-Time",
         "o",
@@ -229,28 +229,33 @@
     },
     {
       "role": "Marketing",
-      "count": 8,
-      "companies": 8,
+      "count": 11,
+      "companies": 11,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 110000,
-      "salary_max_median": 168000,
-      "top_company": "Ping Identity",
+      "salary_min_median": 89500,
+      "salary_max_median": 100000,
+      "top_company": "Mission Inbox",
       "top_tags": [
         "marketing",
         "Full-Time",
-        "devops"
+        "design",
+        "saas",
+        "customer support",
+        "speech",
+        "video",
+        "exec"
       ]
     },
     {
       "role": "Unknown",
-      "count": 115,
-      "companies": 74,
+      "count": 104,
+      "companies": 73,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 115000,
-      "salary_max_median": 160000,
-      "top_company": "GitLab",
+      "salary_min_median": 156200,
+      "salary_max_median": 200000,
+      "top_company": "CrowdStrike",
       "top_tags": [
         "Full-Time",
         "devops",
