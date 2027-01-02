@@ -1,11 +1,11 @@
 {
-  "total": 285,
-  "vibe_total": 9,
-  "vibe_share": 0.03,
+  "total": 284,
+  "vibe_total": 10,
+  "vibe_share": 0.04,
   "by_source": {
     "remoteok": 100,
     "jobicy": 100,
-    "workingnomads": 35,
+    "workingnomads": 34,
     "aidevboard": 20,
     "nocodejobs": 14,
     "remotive": 9,
@@ -15,15 +15,16 @@
   "roles": [
     {
       "role": "AI / Vibe Dev",
-      "count": 8,
-      "companies": 4,
-      "vibe_count": 8,
+      "count": 9,
+      "companies": 5,
+      "vibe_count": 9,
       "vibe_share": 1.0,
-      "salary_min_median": 65000,
-      "salary_max_median": 94500,
+      "salary_min_median": 70000,
+      "salary_max_median": 99000,
       "top_company": "NoCodeJobs",
       "top_tags": [
         "devops",
+        "Full-Time",
         "ai agents",
         "n8n",
         "bubble",
@@ -34,61 +35,61 @@
     },
     {
       "role": "Engineering",
-      "count": 68,
-      "companies": 31,
+      "count": 58,
+      "companies": 37,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 182500,
-      "salary_max_median": 227500,
-      "top_company": "BJAK",
+      "salary_min_median": 170500,
+      "salary_max_median": 220000,
+      "top_company": "Proxify",
       "top_tags": [
         "Full-Time",
         "programming",
         "e",
         "a",
+        "llm",
         "t",
         "s",
-        "r",
-        "llm"
+        "r"
       ]
     },
     {
       "role": "QA / Testing",
-      "count": 2,
-      "companies": 2,
+      "count": 5,
+      "companies": 5,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "MKS2 Technologies",
+      "salary_min_median": 71000,
+      "salary_max_median": 103500,
+      "top_company": "Hudl",
       "top_tags": [
+        "Full-Time",
         "Contract",
         "p",
         "l",
         "a",
         "y",
         "w",
-        "r",
-        "i"
+        "r"
       ]
     },
     {
       "role": "Data",
-      "count": 16,
+      "count": 15,
       "companies": 12,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 164500,
-      "salary_max_median": 217500,
+      "salary_min_median": 165000,
+      "salary_max_median": 205000,
       "top_company": "Proxify",
       "top_tags": [
         "a",
         "agents",
         "data-science",
         "payments",
-        "fine-tuning",
-        "llm",
         "generative-ai",
+        "llm",
+        "fine-tuning",
         "data-pipeline"
       ]
     },
@@ -114,28 +115,28 @@
     },
     {
       "role": "Support",
-      "count": 6,
-      "companies": 6,
+      "count": 8,
+      "companies": 8,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 36296,
-      "salary_max_median": 55000,
+      "salary_min_median": 18161,
+      "salary_max_median": 27516,
       "top_company": "PetVet Care Centers",
       "top_tags": [
         "customer support",
+        "Full-Time",
         "hr",
         "sys admin",
         "infosec",
         "education",
         "technical",
-        "dev",
-        "microsoft"
+        "dev"
       ]
     },
     {
       "role": "Sysadmin / DevOps",
-      "count": 8,
-      "companies": 6,
+      "count": 11,
+      "companies": 9,
       "vibe_count": 0,
       "vibe_share": 0.0,
       "salary_min_median": 110000,
@@ -145,11 +146,11 @@
         "s",
         "e",
         "p",
+        "Full-Time",
         "d",
         "v",
         "o",
-        "devops",
-        "c"
+        "devops"
       ]
     },
     {
@@ -158,14 +159,14 @@
       "companies": 14,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 211000,
-      "salary_max_median": 255000,
-      "top_company": "CrowdStrike",
+      "salary_min_median": 135000,
+      "salary_max_median": 165000,
+      "top_company": "NVIDIA",
       "top_tags": [
         "devops",
-        "Full-Time",
         "exec",
         "cloud",
+        "Full-Time",
         "security",
         "s",
         "e",
@@ -178,43 +179,43 @@
       "companies": 11,
       "vibe_count": 1,
       "vibe_share": 0.07,
-      "salary_min_median": 100000,
-      "salary_max_median": 140000,
+      "salary_min_median": 50000,
+      "salary_max_median": 70000,
       "top_company": "NoCodeJobs",
       "top_tags": [
-        "Full-Time",
+        "Contract",
         "design",
         "product",
+        "Full-Time",
         "recruiting",
         "hr",
         "sourcing",
-        "finance",
-        "sales"
+        "finance"
       ]
     },
     {
       "role": "Product / PM",
-      "count": 3,
-      "companies": 3,
+      "count": 7,
+      "companies": 6,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": null,
-      "salary_max_median": null,
-      "top_company": "NVIDIA",
+      "salary_min_median": 150060,
+      "salary_max_median": 228750,
+      "top_company": "Twilio",
       "top_tags": [
-        "product",
-        "Full-Time"
+        "Full-Time",
+        "product"
       ]
     },
     {
       "role": "Sales / SDR",
-      "count": 21,
-      "companies": 18,
+      "count": 28,
+      "companies": 22,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 131000,
-      "salary_max_median": 161000,
-      "top_company": "Meter",
+      "salary_min_median": 115510,
+      "salary_max_median": 150000,
+      "top_company": "Zscaler",
       "top_tags": [
         "Full-Time",
         "sales",
@@ -228,16 +229,16 @@
     },
     {
       "role": "Marketing",
-      "count": 11,
-      "companies": 11,
+      "count": 9,
+      "companies": 9,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 120000,
-      "salary_max_median": 140000,
+      "salary_min_median": 142500,
+      "salary_max_median": 170000,
       "top_company": "Hard Rock Digital",
       "top_tags": [
-        "Full-Time",
         "marketing",
+        "Full-Time",
         "customer support",
         "api-design",
         "distributed-systems",
@@ -266,29 +267,29 @@
     },
     {
       "role": "Unknown",
-      "count": 106,
-      "companies": 69,
+      "count": 98,
+      "companies": 68,
       "vibe_count": 0,
       "vibe_share": 0.0,
-      "salary_min_median": 120000,
-      "salary_max_median": 170000,
-      "top_company": "BJAK",
+      "salary_min_median": 105500,
+      "salary_max_median": 130000,
+      "top_company": "EverAI",
       "top_tags": [
         "Full-Time",
         "devops",
         "customer support",
-        "Contract",
         "marketing",
         "other",
         "sales",
-        "exec"
+        "exec",
+        "programming"
       ]
     }
   ],
   "track_counts": {
     "ai_agents": {
-      "count": 5,
-      "vibe": 5,
+      "count": 6,
+      "vibe": 6,
       "enabled": true
     },
     "prompt_eng": {
